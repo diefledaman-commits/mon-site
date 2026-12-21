@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecological Restoration Observatory - Écosolutions Worldwide</title>
+    <meta name="theme-color" content="#1b5e20">
+    <link rel="canonical" href="https://www.ecosolutionsworldwide.com/en/observatoire.html">
+    <link rel="alternate" hreflang="fr" href="https://www.ecosolutionsworldwide.com/observatoire.html">
+    <link rel="alternate" hreflang="en" href="https://www.ecosolutionsworldwide.com/en/observatoire.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.ecosolutionsworldwide.com/observatoire.html">
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/fphigrgy7/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ECOSOLUTIONS WORLDWIDE">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Ecological Restoration Observatory - Écosolutions Worldwide">
+    <meta property="og:description" content="Territorial monitoring of ecological restoration initiatives: intervention areas, technical approaches, documented results, difficulties and lessons learned.">
+    <meta property="og:url" content="https://www.ecosolutionsworldwide.com/en/observatoire.html">
+    <meta property="og:image" content="https://ik.imagekit.io/fphigrgy7/image1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="Territorial monitoring of ecological restoration initiatives: intervention areas, technical approaches, documented results, difficulties and lessons learned.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <style>
+        .obs-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 30px 0 35px;
+        }
+        .obs-filter-btn {
+            background: #ffffff;
+            border: 1px solid #d1e3d8;
+            color: #1b4332;
+            padding: 9px 18px;
+            border-radius: 30px;
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 0.88rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .obs-filter-btn.active, .obs-filter-btn:hover {
+            background: #1b4332;
+            color: #ffffff;
+            border-color: #1b4332;
+        }
+
+        .obs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 28px;
+        }
+        .obs-card {
+            background: #ffffff;
+            border-radius: 12px;
+            border: 1px solid #e6eee9;
+            padding: 28px 25px;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.04);
+            display: flex;
+            flex-direction: column;
+        }
+        .obs-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .obs-zone {
+            background: #e8f5ee;
+            color: #1b5e20;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+        .obs-status {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #b7791f;
+        }
+        .obs-card h3 {
+            color: #1b4332;
+            font-size: 1.2rem;
+            margin: 0 0 14px;
+            line-height: 1.4;
+        }
+        .obs-detail-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.91rem;
+            color: #4a5568;
+            line-height: 1.6;
+        }
+        .obs-detail-list li {
+            padding: 8px 0;
+            border-top: 1px solid #f0f4f2;
+        }
+        .obs-detail-list strong {
+            color: #1b4332;
+        }
+
+        .lessons-panel {
+            background: #f4fbf7;
+            border-left: 5px solid #27ae60;
+            border-radius: 12px;
+            padding: 35px;
+            margin-top: 55px;
+        }
+        .lessons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-top: 22px;
+        }
+        .lesson-box {
+            background: #ffffff;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+        .lesson-box h4 { color: #1b4332; margin: 0 0 8px; }
+        .lesson-box p { color: #555; font-size: 0.92rem; line-height: 1.6; margin: 0; }</style>
+	<style>
+    @media (max-width: 768px) { .eco-footer-globe { font-size: 13.75rem; right: -50px; } .eco-footer-top { margin-bottom: 35px; } }</style>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Écosolutions Worldwide logo" class="brand-logo">
+               <div class="brand-text">
+                    <span class="brand-name">Ecosolutions</span>
+                    <span class="brand-sub">Worldwide</span>
+                </div>
+            </a>
+            <!-- Navigation principale : structurée avec sous-menus -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="about.html">The Organization <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="equipe.html">Team</a></li>
+                        <li><a href="partenaires.html">Partners</a></li>
+                        <li><a href="nous-rejoindre.html">Join us</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="services.html">Expertise &amp; GIS <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html">Services &amp; GIS</a></li>
+                        <li><a href="recherche.html">Scientific research</a></li>
+                        <li><a href="referentiel-evaluation.html">Framework &amp; Evaluation</a></li>
+                        <li><a href="etudes-diagnostics.html">Studies and diagnostics</a></li>
+                        <li><a href="regeneration-naturelle-assistee.html">Assisted natural regeneration</a></li>
+                        <li><a href="formations-renforcement-capacites.html">Training and capacity building</a></li>
+                    </ul>
+                </li>
+                <li><a href="projets.html">Projects</a></li>
+                <li><a href="REALISATION.html">Achievements</a></li>
+                <li class="has-dropdown">
+                    <a href="observatoire.html" class="active">Resources <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="observatoire.html" class="active" aria-current="page">Observatory</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="don.html" class="nav-don" title="Donate"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> <span class="nav-don-label">Donate</span></a>
+                <a href="../observatoire.html" class="lang-switch" hreflang="fr" lang="fr" title="Version française" aria-label="Passer en français"><span>FR</span><span class="is-current">EN</span></a>
+                <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open the menu" aria-controls="mobileMenu" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <div class="mobile-menu-header">
+            <span>Navigation</span>
+            <button class="close-btn" id="closeMenu" type="button" aria-label="Close the menu">&times;</button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="mobile-group-title">The Organization</li>
+            <li><a href="about.html" class="mobile-sublink">About us</a></li>
+            <li><a href="equipe.html" class="mobile-sublink">Team</a></li>
+            <li><a href="partenaires.html" class="mobile-sublink">Partners</a></li>
+            <li><a href="nous-rejoindre.html" class="mobile-sublink">Join us</a></li>
+            <li class="mobile-group-title">Expertise &amp; GIS</li>
+            <li><a href="services.html" class="mobile-sublink">Services &amp; GIS</a></li>
+            <li><a href="recherche.html" class="mobile-sublink">Scientific research</a></li>
+            <li><a href="referentiel-evaluation.html" class="mobile-sublink">Framework &amp; Evaluation</a></li>
+            <li><a href="etudes-diagnostics.html" class="mobile-sublink">Studies and diagnostics</a></li>
+            <li><a href="regeneration-naturelle-assistee.html" class="mobile-sublink">Assisted natural regeneration</a></li>
+            <li><a href="formations-renforcement-capacites.html" class="mobile-sublink">Training and capacity building</a></li>
+            <li><a href="projets.html">Projects</a></li>
+            <li><a href="REALISATION.html">Achievements</a></li>
+            <li class="mobile-group-title">Resources</li>
+            <li><a href="observatoire.html" class="mobile-sublink" aria-current="page">Observatory</a></li>
+            <li><a href="publications.html" class="mobile-sublink">Publications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        <li><a href="don.html" class="mobile-don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Donate</a></li>
+            <li><a href="../observatoire.html" hreflang="fr" lang="fr"><i class="fas fa-language" aria-hidden="true"></i> Version française</a></li>
+        </ul>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <section class="page-banner">
+        <div class="container">
+            <span class="badge-gold">Territorial Watch &amp; Capitalization</span>
+            <h1>Ecological Restoration Observatory</h1>
+            <p>Objectively documenting restoration initiatives in the territories: intervention areas, technical approaches, observed results, constraints and lessons learned.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="badge-gold">Territorial Sheets</span>
+                <h2>Initiatives &amp; Ecosystems Observed</h2>
+                <p>The Observatory records and analyses restoration dynamics in order to share lessons learned among field stakeholders.</p>
+            </div>
+
+            <div class="obs-filters">
+                <button class="obs-filter-btn active" data-zone="all">All areas</button>
+                <button class="obs-filter-btn" data-zone="ouest">Western Highlands</button>
+                <button class="obs-filter-btn" data-zone="agroforesterie">Agroforestry Basins</button>
+                <button class="obs-filter-btn" data-zone="foret">Forest Ecosystems</button>
+            </div>
+
+            <div class="obs-grid">
+                <!-- Fiche 1 -->
+                <article class="obs-card" data-zone="ouest">
+                    <div class="obs-header">
+                        <span class="obs-zone"><i class="fas fa-map-marker-alt"></i> Dschang / Menoua (West)</span>
+                        <span class="obs-status">Monitoring ongoing</span>
+                    </div>
+                    <h3>Stabilization of eroded slopes and peri-urban reforestation</h3>
+                    <ul class="obs-detail-list">
+                        <li><strong>Organizations involved:</strong> Municipality of Dschang, Écosolutions Worldwide, local CSOs.</li>
+                        <li><strong>Approaches used:</strong> Citizen planting of fruit and ornamental trees, GIS diagnosis of sensitive slopes.</li>
+                        <li><strong>Documented results:</strong> Multi-sector mobilization and mapping of priority runoff areas.</li>
+                        <li><strong>Difficulties &amp; Lessons learned:</strong> Need for individual post-planting monitoring and protection measures against stray animals and bush fires.</li>
+                    </ul>
+                </article>
+
+                <!-- Fiche 2 -->
+                <article class="obs-card" data-zone="agroforesterie">
+                    <div class="obs-header">
+                        <span class="obs-zone"><i class="fas fa-map-marker-alt"></i> Moungo &amp; Noun basins</span>
+                        <span class="obs-status">Documented diagnosis</span>
+                    </div>
+                    <h3>Diversification of coffee-based agroforestry systems</h3>
+                    <ul class="obs-detail-list">
+                        <li><strong>Organizations involved:</strong> Écosolutions Worldwide, local producers and cooperatives.</li>
+                        <li><strong>Approaches used:</strong> Comparative floristic inventories and assessment of the shade stratum (associated forest and fruit species).</li>
+                        <li><strong>Documented results:</strong> High species richness in diversified plots, in contrast with the impoverishment of simplified systems.</li>
+                        <li><strong>Difficulties &amp; Lessons learned:</strong> Integrating multi-purpose shade trees improves both biodiversity and household economic resilience.</li>
+                    </ul>
+                </article>
+
+                <!-- Fiche 3 -->
+                <article class="obs-card" data-zone="foret">
+                    <div class="obs-header">
+                        <span class="obs-zone"><i class="fas fa-map-marker-alt"></i> Sacred &amp; Community Forests (West)</span>
+                        <span class="obs-status">Baseline</span>
+                    </div>
+                    <h3>Community conservation and carbon stocks of forest patches</h3>
+                    <ul class="obs-detail-list">
+                        <li><strong>Organizations involved:</strong> Traditional chiefdoms, university researchers and Écosolutions Worldwide.</li>
+                        <li><strong>Approaches used:</strong> Dendrometric plots, allometric biomass estimation and multi-date remote sensing.</li>
+                        <li><strong>Documented results:</strong> Significant contribution of sacred forests to conserving local tree species and sequestering carbon.</li>
+                        <li><strong>Difficulties &amp; Lessons learned:</strong> Customary rules effectively protect the core of forest stands, but the edges are under growing agricultural pressure, requiring agroforestry buffer zones.</li>
+                    </ul>
+                </article>
+            </div>
+
+            <!-- Synthèse des enseignements -->
+            <div class="lessons-panel">
+                <span class="badge-gold">Cross-cutting Capitalization</span>
+                <h3 style="color: #1b4332; margin: 10px 0 8px;">Main lessons drawn from our observations</h3>
+                <p style="color: #4a5568;">The cross-analysis of monitored interventions highlights four determining factors for ecological success:</p>
+                <div class="lessons-grid">
+                    <div class="lesson-box">
+                        <h4>1. Diagnosis before planting</h4>
+                        <p>Planting without analysing soil quality, the water gradient and existing natural regeneration leads to high mortality rates from the very first dry season.</p>
+                    </div>
+                    <div class="lesson-box">
+                        <h4>2. Priority to local species</h4>
+                        <p>Native species adapted to site conditions show better health resilience and support local biodiversity more.</p>
+                    </div>
+                    <div class="lesson-box">
+                        <h4>3. Monitoring for at least 3 years</h4>
+                        <p>The success of a restoration is not measured on planting day, but through maintenance, replanting of gaps and biophysical monitoring over several annual cycles.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 28px;">
+                    <a href="contact.html" class="btn btn-gold">List an initiative in the Observatory</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="eco-footer">
+    <i class="fas fa-globe-africa eco-footer-globe" aria-hidden="true"></i>
+
+    <div class="eco-footer-inner">
+        <div class="eco-footer-top">
+            <a href="index.html" class="eco-footer-brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Ecosolutions Worldwide logo">
+                <span>Ecosolutions Worldwide</span>
+            </a>
+            <div class="eco-footer-buttons">
+                <a href="nous-rejoindre.html" class="eco-footer-btn">Join us</a>
+                <a href="don.html" class="eco-footer-btn">Donate</a>
+            </div>
+        </div>
+
+        <div class="eco-footer-cols">
+            <div class="eco-footer-col">
+                <h4>Who we are</h4>
+                <ul>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="equipe.html">Our team</a></li>
+                    <li><a href="partenaires.html">Our partners</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Our services</h4>
+                <ul>
+                    <li><a href="services.html">Services &amp; GIS</a></li>
+                    <li><a href="recherche.html">Scientific research</a></li>
+                    <li><a href="referentiel-evaluation.html">Framework &amp; Evaluation</a></li>
+                    <li><a href="etudes-diagnostics.html">Studies and diagnostics</a></li>
+                    <li><a href="regeneration-naturelle-assistee.html">Assisted natural regeneration</a></li>
+                    <li><a href="formations-renforcement-capacites.html">Training and capacity building</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="projets.html">Projects</a></li>
+                    <li><a href="REALISATION.html">Achievements</a></li>
+                    <li><a href="observatoire.html">Observatory</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Contact us</h4>
+                <p>Dschang, West Region, Cameroon</p>
+                <p>Tel: <a href="tel:+237699346168">+237 699 346 168</a></p>
+                <p><a href="mailto:ecosolutionsworldwide1@gmail.com">ecosolutionsworldwide1@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="eco-footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61567503350663" target="_blank" rel="noopener noreferrer" aria-label="Ecosolutions Worldwide on Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/ecosolutions-worldwide/" target="_blank" rel="noopener noreferrer" aria-label="Ecosolutions Worldwide on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <div class="eco-footer-legal">
+        <p>Registration receipt No. 000089/RDA/F.34/SAAJP — Dschang | NIU: M092518807713F</p>
+        <p>© 2026 Ecosolutions Worldwide — All rights reserved | <a href="mentions-legales.html">Legal notice</a></p>
+    </div>
+</footer>
+
+    <script src="../js/script.js" defer></script>
+    <script>
+        document.querySelectorAll('.obs-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.obs-filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const zone = btn.getAttribute('data-zone');
+                document.querySelectorAll('.obs-card').forEach(card => {
+                    card.style.display = (zone === 'all' || card.getAttribute('data-zone') === zone) ? 'flex' : 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECOSOLUTIONS WORLDWIDE | Action research, ecological engineering &amp; geomatics</title>
+    <meta name="description" content="ECOSOLUTIONS WORLDWIDE, an association based in Dschang (Cameroon): action research, ecological diagnosis, ecosystem restoration and geomatics (GIS).">
+    <meta name="theme-color" content="#1b5e20">
+    <link rel="canonical" href="https://www.ecosolutionsworldwide.com/en/index.html">
+    <link rel="alternate" hreflang="fr" href="https://www.ecosolutionsworldwide.com/">
+    <link rel="alternate" hreflang="en" href="https://www.ecosolutionsworldwide.com/en/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.ecosolutionsworldwide.com/">
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/fphigrgy7/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ECOSOLUTIONS WORLDWIDE">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="ECOSOLUTIONS WORLDWIDE | Action research, ecological engineering &amp; geomatics">
+    <meta property="og:description" content="ECOSOLUTIONS WORLDWIDE, an association based in Dschang (Cameroon): action research, ecological diagnosis, ecosystem restoration and geomatics (GIS).">
+    <meta property="og:url" content="https://www.ecosolutionsworldwide.com/en/index.html">
+    <meta property="og:image" content="https://ik.imagekit.io/fphigrgy7/image1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Polices modernes Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    
+    <!-- Icônes FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+
+    <!-- Styles CSS intégrés pour les nouvelles sections (Carrousel, FormSubmit, FAQ, etc.) -->
+    <style>
+        /* Base & Utilitaires supplémentaires */
+        .text-center { text-align: center; }
+        .mb-2 { margin-bottom: 20px; }
+        .mb-4 { margin-bottom: 40px; }
+        .mt-4 { margin-top: 40px; }
+        .text-gold { color: #fbc02d; }
+        
+        /* Section Méthodologie */
+        .methodology-content { display: flex; gap: 3rem; align-items: center; flex-wrap: wrap; margin-top: 30px; }
+        .methodology-text, .methodology-image { flex: 1; min-width: 300px; }
+        .methodology-list { list-style: none; padding-left: 0; }
+        .methodology-list li { margin-bottom: 15px; font-size: 1.1rem; display: flex; align-items: center; }
+        .methodology-list i { color: #28a745; margin-right: 15px; font-size: 1.3rem; }
+
+        /* Section Outils Technologiques */
+        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
+        .tool-card { background: #fff; padding: 25px; border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s; border-bottom: 3px solid transparent; }
+        .tool-card:hover { transform: translateY(-5px); border-bottom: 3px solid #28a745; }
+        .tool-card i { font-size: 2.5rem; color: #28a745; margin-bottom: 15px; }
+
+        /* Carrousel Partenaires */
+        .partners-section { background-color: #f8f9fa; padding: 60px 0; border-top: 1px solid #eaeaea; border-bottom: 1px solid #eaeaea; }
+        .carousel-container { overflow: hidden; white-space: nowrap; position: relative; width: 100%; padding: 20px 0; }
+        .carousel-track { display: inline-block; animation: scroll 25s linear infinite; }
+        .carousel-track img { margin: 0 40px; vertical-align: middle; height: 80px; filter: grayscale(100%); opacity: 0.6; transition: all 0.3s ease; }
+        .carousel-track img:hover { filter: grayscale(0%); opacity: 1; transform: scale(1.1); }
+        @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* Section FAQ */
+        .faq-section { padding: 80px 0; background: #fff; }
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item { border-bottom: 1px solid #eee; padding: 20px 0; }
+        .faq-question { font-weight: 700; font-size: 1.2rem; margin-bottom: 10px; color: #333; display: flex; align-items: center; }
+        .faq-question i { margin-right: 15px; color: #fbc02d; }
+        .faq-answer { color: #666; line-height: 1.6; padding-left: 35px; }
+
+        /* FormSubmit CTA */
+        .cta-banner-advanced { background: linear-gradient(135deg, #1b5e20, #2e7d32); color: white; padding: 80px 0; position: relative; overflow: hidden; }
+        .cta-banner-advanced::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%); pointer-events: none; }
+        .form-glass { background: rgba(255,255,255,0.1); padding: 40px; border-radius: 15px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 15px 35px rgba(0,0,0,0.2); }
+        .form-input { width: 100%; padding: 15px; border: none; border-radius: 8px; margin-bottom: 20px; font-family: inherit; font-size: 1rem; }
+        .cta-submit-btn { background-color: #fbc02d; color: #000; font-weight: 800; padding: 18px 30px; font-size: 1.1rem; border: none; border-radius: 8px; cursor: pointer; transition: all 0.3s; width: 100%; text-transform: uppercase; letter-spacing: 1px; }
+        .cta-submit-btn:hover { background-color: #fdd835; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+
+        /* Bouton Nav Spécial */
+        .btn-nav-special { background-color: #fbc02d !important; color: #000 !important; font-weight: 700; box-shadow: 0 4px 10px rgba(251,192,45,0.3); }
+        .btn-nav-special:hover { background-color: #fdd835 !important; transform: translateY(-2px); }</style>
+    <style>
+        @media (max-width: 768px) { .eco-footer-globe { font-size: 13.75rem; right: -50px; } .eco-footer-top { margin-bottom: 35px; } }</style>
+</head>
+<body>
+    <!-- Barre de Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Ecosolutions Worldwide logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Ecosolutions</span>
+                    <span class="brand-sub">Worldwide</span>
+                </div>
+            </a>
+            <!-- Navigation principale : structurée avec sous-menus -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="about.html">The Organization <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="equipe.html">Team</a></li>
+                        <li><a href="partenaires.html">Partners</a></li>
+                        <li><a href="nous-rejoindre.html">Join us</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="services.html">Expertise &amp; GIS <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html">Services &amp; GIS</a></li>
+                        <li><a href="recherche.html">Scientific research</a></li>
+                        <li><a href="referentiel-evaluation.html">Framework &amp; Evaluation</a></li>
+                        <li><a href="etudes-diagnostics.html">Studies and diagnostics</a></li>
+                        <li><a href="regeneration-naturelle-assistee.html">Assisted natural regeneration</a></li>
+                        <li><a href="formations-renforcement-capacites.html">Training and capacity building</a></li>
+                    </ul>
+                </li>
+                <li><a href="projets.html">Projects</a></li>
+                <li><a href="REALISATION.html">Achievements</a></li>
+                <li class="has-dropdown">
+                    <a href="observatoire.html">Resources <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="observatoire.html">Observatory</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="don.html" class="nav-don" title="Donate"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> <span class="nav-don-label">Donate</span></a>
+                <a href="../index.html" class="lang-switch" hreflang="fr" lang="fr" title="Version française" aria-label="Passer en français"><span>FR</span><span class="is-current">EN</span></a>
+                <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open the menu" aria-controls="mobileMenu" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    
+<!-- Section images -->
+    <div class="image-section">
+        <img src="https://ik.imagekit.io/fphigrgy7/image1.jpg" alt="Restoration of degraded ecosystems">
+        <img src="https://ik.imagekit.io/fphigrgy7/image2.jpg" alt="Mapping and analysis of ecosystems">
+        <img src="https://ik.imagekit.io/fphigrgy7/image3.jpg" alt="Training local communities in sustainable farming practices">
+    </div>
+
+    <!-- Menu mobile : mêmes rubriques et même ordre que la navigation principale -->
+    <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <div class="mobile-menu-header">
+            <span>Navigation</span>
+            <button class="close-btn" id="closeMenu" type="button" aria-label="Close the menu">&times;</button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li class="mobile-group-title">The Organization</li>
+            <li><a href="about.html" class="mobile-sublink">About us</a></li>
+            <li><a href="equipe.html" class="mobile-sublink">Team</a></li>
+            <li><a href="partenaires.html" class="mobile-sublink">Partners</a></li>
+            <li><a href="nous-rejoindre.html" class="mobile-sublink">Join us</a></li>
+            <li class="mobile-group-title">Expertise &amp; GIS</li>
+            <li><a href="services.html" class="mobile-sublink">Services &amp; GIS</a></li>
+            <li><a href="recherche.html" class="mobile-sublink">Scientific research</a></li>
+            <li><a href="referentiel-evaluation.html" class="mobile-sublink">Framework &amp; Evaluation</a></li>
+            <li><a href="etudes-diagnostics.html" class="mobile-sublink">Studies and diagnostics</a></li>
+            <li><a href="regeneration-naturelle-assistee.html" class="mobile-sublink">Assisted natural regeneration</a></li>
+            <li><a href="formations-renforcement-capacites.html" class="mobile-sublink">Training and capacity building</a></li>
+            <li><a href="projets.html">Projects</a></li>
+            <li><a href="REALISATION.html">Achievements</a></li>
+            <li class="mobile-group-title">Resources</li>
+            <li><a href="observatoire.html" class="mobile-sublink">Observatory</a></li>
+            <li><a href="publications.html" class="mobile-sublink">Publications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        <li><a href="don.html" class="mobile-don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Donate</a></li>
+            <li><a href="../index.html" hreflang="fr" lang="fr"><i class="fas fa-language" aria-hidden="true"></i> Version française</a></li>
+        </ul>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Hero Section Moderne -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://ik.imagekit.io/fphigrgy7/image4.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <div class="hero-container">
+            <div class="badge"><i class="fas fa-map-marker-alt"></i> Dschang, Cameroon • Central Africa</div>
+            <h1>Understanding ecosystems, designing solutions and measuring their impact</h1>
+            <p>ECOSOLUTIONS WORLDWIDE draws on action research, ecological diagnosis, restoration engineering and geospatial technologies to serve biodiversity and the sustainable development of territories.</p>
+            <div class="hero-cta">
+                <a href="services.html" class="btn btn-primary">Discover our expertise</a>
+                <a href="contact.html" class="btn btn-secondary"><i class="fas fa-handshake"></i> Work with us</a>
+            </div>
+        </div>
+    </section>	
+
+    <!-- Chiffres Clés / Statistiques -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <h3>Action research</h3>
+                <p>Knowledge that supports decision-making</p>
+            </div>
+            <div class="stat-card">
+                <h3>Diagnosis</h3>
+                <p>Understanding before intervening</p>
+            </div>
+            <div class="stat-card">
+                <h3>Geomatics</h3>
+                <p>Analysing and monitoring territories</p>
+            </div>
+            <div class="stat-card">
+                <h3>Participation</h3>
+                <p>Combining science and local knowledge</p>
+            </div>
+        </div>
+    </section>
+	<section class="section bg-light" style="padding: 80px 0;">
+        <div class="container">
+            <div class="methodology-content">
+                <div class="methodology-image">
+                    <img src="https://ik.imagekit.io/fphigrgy7/image1.jpg" alt="Ecosolutions fieldwork" style="width: 100%; border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.15);" loading="lazy">
+                </div>
+                <div class="methodology-text">
+                    <span class="sub text-gold" style="font-weight: bold; text-transform: uppercase; letter-spacing: 2px;">Our Vision</span>
+                    <h2 class="mb-4">Ecological responses grounded in diagnosis and evidence</h2>
+                    <p style="font-size: 1.1rem; color: #555; line-height: 1.8; margin-bottom: 20px;">Based in Dschang, in the West Region of Cameroon, <strong>ECOSOLUTIONS WORLDWIDE</strong> supports public authorities, organizations, communities and technical partners in understanding ecological issues and designing responses adapted to the realities of each territory.</p>
+                    <p style="font-size: 1.1rem; color: #555; line-height: 1.8; margin-bottom: 20px;">Our principle is simple: <strong>understand before acting</strong>. Depending on the causes of degradation and the characteristics of the environment, responses may combine assisted natural regeneration, soil and water restoration, habitat management, agroforestry or the planting of adapted species where justified.</p>
+                    <a href="about.html" class="btn btn-secondary mt-4" style="color: #1b5e20; border-color: #1b5e20;">Discover our story <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+	<!-- DÉBUT DE LA SECTION IMAGE CENTRÉE ET AJUSTÉE -->
+<section style="
+    width: 100%;
+    max-width: 1200px;      /* Largeur maximale sur très grand écran (modifiez si besoin) */
+    margin: 40px auto;      /* 'auto' centre automatiquement le bloc horizontalement */
+    padding: 0 15px;        /* Petite marge de sécurité sur les bords du téléphone */
+    box-sizing: border-box;
+    text-align: center;
+">
+    <img src="https://ik.imagekit.io/fphigrgy7/image20.jpg?tr=w-1920,q-85" 
+         alt="Restoration of degraded land - Ecosolutions Worldwide"
+         style="
+            width: 100%;        /* S'ajuste automatiquement à la largeur disponible */
+            max-width: 100%;    /* Ne dépasse jamais de l'écran */
+            height: auto;       /* Garde les proportions exactes sans rien couper */
+            display: block;
+            margin: 0 auto;     /* Centre l'image */
+            border-radius: 8px; /* Optionnel : arrondit légèrement les coins (mettez 0px pour des bords droits) */
+         " loading="lazy" decoding="async">
+</section>
+<!-- FIN DE LA SECTION IMAGE CENTRÉE ET AJUSTÉE -->
+	<!-- SECTION MAJEURE : Méthodologie et Grille inclusive -->
+    <section class="section bg-light" id="methodologie" style="padding: 100px 0; border-top: 1px solid #e0e0e0;">
+        <div class="container">
+            <div class="section-title text-center mb-4">
+                <span class="sub">Participatory ecological evaluation</span>
+                <h2>Building quality criteria with local stakeholders</h2>
+            </div>
+            <div class="methodology-content">
+                <div class="methodology-text">
+                    <p style="font-size: 1.15rem; color: #444; line-height: 1.8;">A restoration initiative cannot be judged solely by the number of trees planted. It is necessary to examine the relevance of ecological choices, the quality of implementation, long-term monitoring and the results observed in the field.</p>
+                    <p style="font-size: 1.15rem; color: #444; line-height: 1.8; margin-bottom: 30px;">ECOSOLUTIONS WORLDWIDE is working on the co-construction of a territorial evaluation framework. The approach under consideration involves, in particular:</p>
+                    <ul class="methodology-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Communities and traditional authorities:</strong> local knowledge, uses and priorities of the territory.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Administrations and local authorities:</strong> consistency with territorial policies and realities.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Researchers and universities:</strong> scientific relevance, indicators and measurement methods.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Civil society organizations and project holders:</strong> implementation experience and sharing of lessons learned.</li>
+                    </ul>
+                </div>
+                <div class="methodology-image">
+                    <img src="https://ik.imagekit.io/fphigrgy7/image3.jpg" alt="Co-construction and participatory approach" style="width: 100%; border-radius: 15px; box-shadow: 0 15px 35px rgba(0,0,0,0.1);" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Domaines d'Intervention alignés sur les statuts -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub">Our statutory areas of expertise</span>
+                <h2>Four complementary areas of expertise</h2>
+            </div>
+
+            <div class="cards-grid">
+                <div class="feature-card">
+                    <h3>Research, evaluation &amp; ecological innovation</h3>
+                    <p>Action research, evaluation of restoration initiatives, ecological monitoring and knowledge valorization.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Diagnosis &amp; restoration engineering</h3>
+                    <p>Analysing soil, water, vegetation and pressures to propose suitable restoration options.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Geomatics &amp; environmental intelligence</h3>
+                    <p>GIS mapping, remote sensing, georeferenced inventories and environmental data analysis.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Territorial development &amp; capacity</h3>
+                    <p>Consultation, community mobilization, training and support for local stakeholders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carte Interactive -->
+    <section class="section bg-light" id="carte">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub">Geospatial resources</span>
+                <h2>Observing territories to better guide action</h2>
+                <p>The Restor platform makes it possible to explore initiatives and information related to ecosystem restoration. It is a complementary resource, not a real-time monitoring tool of ECOSOLUTIONS WORLDWIDE.</p>
+            </div>
+      
+			<div class="map-wrapper">
+				<iframe src="https://restor.eco/map/" loading="lazy" width="100%" height="500" style="border:0;" allowfullscreen=""></iframe>
+			</div>
+        </div>
+    </section>
+<!-- Pourquoi nous rejoindre -->
+    <section class="section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <span class="badge-gold">Our working method</span>
+                <h2>From analysis to action, with documented monitoring</h2>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="feature-card" style="border-top: 4px solid #28a745;">
+                    <h3>Understanding the environment</h3>
+                    <p>We use field data, inventories and geospatial tools to characterize ecosystems and the pressures they face.</p>
+                </div>
+                <div class="feature-card" style="border-top: 4px solid #fbc02d;">
+                    <h3>Basing choices on evidence</h3>
+                    <p>Recommendations rely on available information, field observations and relevant scientific knowledge.</p>
+                </div>
+                <div class="feature-card" style="border-top: 4px solid #17a2b8;">
+                    <h3>Choosing suitable solutions</h3>
+                    <p>Options are defined according to the causes of degradation, ecological objectives and the capacities of the stakeholders involved.</p>
+                </div>
+                <div class="feature-card" style="border-top: 4px solid #dc3545;">
+                    <h3>Monitoring and learning</h3>
+                    <p>Site-specific indicators make it possible to document progress, difficulties and necessary adjustments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appel à l'action / Partenariat -->
+    <section class="cta-banner">
+        <div class="container cta-box">
+            <h2>Do you have a project, a study need or an idea for collaboration?</h2>
+            <p>Let's discuss your ecological challenges, your technical needs or partnership opportunities.</p>
+            <a href="contact.html" class="btn btn-primary">Discuss your needs</a>
+        </div>
+    </section>
+
+    <!-- Footer Professionnel -->
+	<!-- Section Don (Uniquement sur l'accueil) -->
+    <section class="donate-section" style="padding: 80px 0; background-color: #f4fbf7; text-align: center; border-top: 1px solid #e0e0e0;">
+        <div class="container">
+            <span class="badge-gold" style="background: #27ae60; color: white; padding: 5px 15px; border-radius: 20px; font-weight: bold; margin-bottom: 15px; display: inline-block;">Support our NGO</span>
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Take action with us</h2>
+            <p style="font-size: 1.1rem; color: #555; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">Your support contributes to our public-interest actions, knowledge production and field initiatives. The resources mobilized are allocated to the activities presented and are monitored.</p>
+            <a href="don.html" class="btn btn-primary" style="background-color: #fbc02d; color: #000; font-weight: 800; padding: 18px 45px; font-size: 1.2rem; border-radius: 8px; box-shadow: 0 10px 25px rgba(251,192,45,0.4); text-decoration: none; transition: transform 0.3s ease;">
+                <i class="fas fa-hand-holding-heart" style="margin-right: 10px;"></i> Donate
+            </a>
+        </div>
+    </section>
+    <footer class="eco-footer">
+        <i class="fas fa-globe-africa eco-footer-globe" aria-hidden="true"></i>
+
+        <div class="eco-footer-inner">
+            <div class="eco-footer-top">
+                <a href="index.html" class="eco-footer-brand">
+                    <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Ecosolutions Worldwide logo" loading="lazy" decoding="async">
+                    <span>Ecosolutions Worldwide</span>
+                </a>
+                <div class="eco-footer-buttons">
+                    <a href="nous-rejoindre.html" class="eco-footer-btn">Join us</a>
+                    <a href="don.html" class="eco-footer-btn">Donate</a>
+                </div>
+            </div>
+
+            <div class="eco-footer-cols">
+                <div class="eco-footer-col">
+                    <h4>Who we are</h4>
+                    <ul>
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="equipe.html">Our team</a></li>
+                        <li><a href="partenaires.html">Our partners</a></li>
+                    </ul>
+                </div>
+                <div class="eco-footer-col">
+                    <h4>Our services</h4>
+                    <ul>
+                        <li><a href="services.html">Services &amp; GIS</a></li>
+                        <li><a href="recherche.html">Scientific research</a></li>
+                        <li><a href="referentiel-evaluation.html">Framework &amp; Evaluation</a></li>
+                        <li><a href="etudes-diagnostics.html">Studies and diagnostics</a></li>
+                        <li><a href="regeneration-naturelle-assistee.html">Assisted natural regeneration</a></li>
+                        <li><a href="formations-renforcement-capacites.html">Training and capacity building</a></li>
+                    </ul>
+                </div>
+                <div class="eco-footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="projets.html">Projects</a></li>
+                        <li><a href="REALISATION.html">Achievements</a></li>
+                        <li><a href="observatoire.html">Observatory</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </div>
+                <div class="eco-footer-col">
+                    <h4>Contact us</h4>
+                    <p>Dschang, West Region, Cameroon</p>
+                    <p>Tel: <a href="tel:+237699346168">+237 699 346 168</a></p>
+                    <p><a href="mailto:ecosolutionsworldwide1@gmail.com">ecosolutionsworldwide1@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="eco-footer-social">
+                <a href="https://www.facebook.com/profile.php?id=61567503350663" target="_blank" rel="noopener noreferrer" aria-label="Ecosolutions Worldwide on Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.linkedin.com/company/ecosolutions-worldwide/" target="_blank" rel="noopener noreferrer" aria-label="Ecosolutions Worldwide on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="eco-footer-legal">
+            <p>Registration receipt No. 000089/RDA/F.34/SAAJP — Dschang | NIU: M092518807713F</p>
+            <p>© 2026 Ecosolutions Worldwide — All rights reserved | <a href="mentions-legales.html">Legal notice</a></p>
+        </div>
+    </footer>
+		 <script src="../js/script.js" defer></script>
+</body>
+</html>

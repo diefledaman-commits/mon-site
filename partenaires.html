@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partenaires & Réseau - Écosolutions Worldwide</title>
+    <meta name="theme-color" content="#1b5e20">
+    <link rel="canonical" href="https://www.ecosolutionsworldwide.com/partenaires.html">
+    <link rel="alternate" hreflang="fr" href="https://www.ecosolutionsworldwide.com/partenaires.html">
+    <link rel="alternate" hreflang="en" href="https://www.ecosolutionsworldwide.com/en/partenaires.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.ecosolutionsworldwide.com/partenaires.html">
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/fphigrgy7/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ECOSOLUTIONS WORLDWIDE">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Partenaires &amp; Réseau - Écosolutions Worldwide">
+    <meta property="og:description" content="Découvrez l&#x27;écosystème d&#x27;Écosolutions Worldwide : nos partenaires stratégiques, gouvernementaux, nationaux et internationaux.">
+    <meta property="og:url" content="https://www.ecosolutionsworldwide.com/partenaires.html">
+    <meta property="og:image" content="https://ik.imagekit.io/fphigrgy7/image1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="Découvrez l'écosystème d'Écosolutions Worldwide : nos partenaires stratégiques, gouvernementaux, nationaux et internationaux.">
+    
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    
+    <!-- Icônes FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+
+    <style>
+        /* Styles spécifiques à la page Partenaires */
+        .partners-banner {
+            background: linear-gradient(rgba(15, 40, 20, 0.9), rgba(15, 40, 20, 0.9)), url('https://ik.imagekit.io/fphigrgy7/image3.jpg') center/cover;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .value-proposition {
+            padding: 80px 0;
+            background-color: #ffffff;
+        }
+
+        .vp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .vp-card {
+            background: #f8f9fa;
+            padding: 40px 30px;
+            border-radius: 8px;
+            border-left: 4px solid #fbc02d;
+            transition: transform 0.3s ease;
+        }
+
+        .vp-card:hover {
+            transform: translateY(-5px);
+            background: #f1f3f5;
+        }
+
+        .vp-card h3 {
+            margin-bottom: 15px;
+            color: #111;
+            font-size: 1.3rem;
+        }
+
+        .vp-card p {
+            color: #555;
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+
+        /* Réseau Actuel & Emplacements Logos */
+        .network-section {
+            padding: 80px 0;
+            background-color: #f4f7f6;
+        }
+
+        .network-category {
+            margin-bottom: 55px;
+        }
+
+        .network-category:last-child {
+            margin-bottom: 0;
+        }
+
+        .network-category h3 {
+            font-size: 1.65rem;
+            color: #1b4332;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #d5e5dc;
+            padding-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .network-category h3 i {
+            color: #27ae60;
+        }
+
+        .partner-logos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 24px;
+        }
+
+        .logo-slot {
+            background: #ffffff;
+            border: 1px solid #e2ece6;
+            border-radius: 12px;
+            min-height: 165px;
+            padding: 20px 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap: 12px;
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .logo-slot:hover {
+            border-color: #27ae60;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+        }
+
+        .logo-slot img {
+            max-width: 100%;
+            max-height: 90px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .logo-slot-name {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #1b4332;
+            line-height: 1.35;
+        }
+
+        /* Formulaire */
+        .join-network-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .join-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+        .modern-form input, .modern-form select, .modern-form textarea {
+            width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit; font-size: 1rem; box-sizing: border-box;
+        }
+        
+        .btn-gold {
+            background-color: #fbc02d; color: #000; font-weight: bold; padding: 15px 30px; border: none; border-radius: 5px; cursor: pointer; width: 100%; transition: 0.3s; font-size: 1.1rem; margin-top: 10px;
+        }
+        .btn-gold:hover { background-color: #fdd835; transform: translateY(-2px); }
+
+        .success-message-box {
+            display: none;
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border: 1px solid #c8e6c9;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: 500;
+        }</style>
+	<style>
+    @media (max-width: 768px) { .eco-footer-globe { font-size: 13.75rem; right: -50px; } .eco-footer-top { margin-bottom: 35px; } }</style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Logo Ecosolutions Worldwide" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Ecosolutions</span>
+                    <span class="brand-sub">Worldwide</span>
+                </div>
+            </a>
+            <!-- Navigation principale : structurée avec sous-menus -->
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li class="has-dropdown">
+                    <a href="about.html" class="active">L'Organisation <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="partenaires.html" class="active" aria-current="page">Partenaires</a></li>
+                        <li><a href="nous-rejoindre.html">Nous rejoindre</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="services.html">Expertise &amp; SIG <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html">Services &amp; SIG</a></li>
+                        <li><a href="recherche.html">Recherche scientifique</a></li>
+                        <li><a href="referentiel-evaluation.html">Référentiel &amp; Évaluation</a></li>
+                        <li><a href="etudes-diagnostics.html">Études et diagnostics</a></li>
+                        <li><a href="regeneration-naturelle-assistee.html">Régénération naturelle assistée</a></li>
+                        <li><a href="formations-renforcement-capacites.html">Formations et renforcement de capacités</a></li>
+                    </ul>
+                </li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="REALISATION.html">Réalisations</a></li>
+                <li class="has-dropdown">
+                    <a href="observatoire.html">Ressources <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="observatoire.html">Observatoire</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="don.html" class="nav-don" title="Faire un don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> <span class="nav-don-label">Faire un don</span></a>
+                <a href="en/partenaires.html" class="lang-switch" hreflang="en" lang="en" title="English version" aria-label="Switch to English"><span class="is-current">FR</span><span>EN</span></a>
+                <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu mobile -->
+    <aside class="mobile-menu" id="mobileMenu" aria-label="Navigation mobile">
+        <div class="mobile-menu-header">
+            <span>Navigation</span>
+            <button class="close-btn" id="closeMenu" type="button" aria-label="Fermer le menu">&times;</button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li class="mobile-group-title">L'Organisation</li>
+            <li><a href="about.html" class="mobile-sublink">À propos</a></li>
+            <li><a href="equipe.html" class="mobile-sublink">Équipe</a></li>
+            <li><a href="partenaires.html" class="mobile-sublink" aria-current="page">Partenaires</a></li>
+            <li><a href="nous-rejoindre.html" class="mobile-sublink">Nous rejoindre</a></li>
+            <li class="mobile-group-title">Expertise &amp; SIG</li>
+            <li><a href="services.html" class="mobile-sublink">Services &amp; SIG</a></li>
+            <li><a href="recherche.html" class="mobile-sublink">Recherche scientifique</a></li>
+            <li><a href="referentiel-evaluation.html" class="mobile-sublink">Référentiel &amp; Évaluation</a></li>
+            <li><a href="etudes-diagnostics.html" class="mobile-sublink">Études et diagnostics</a></li>
+            <li><a href="regeneration-naturelle-assistee.html" class="mobile-sublink">Régénération naturelle assistée</a></li>
+            <li><a href="formations-renforcement-capacites.html" class="mobile-sublink">Formations et renforcement de capacités</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="REALISATION.html">Réalisations</a></li>
+            <li class="mobile-group-title">Ressources</li>
+            <li><a href="observatoire.html" class="mobile-sublink">Observatoire</a></li>
+            <li><a href="publications.html" class="mobile-sublink">Publications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        <li><a href="don.html" class="mobile-don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Faire un don</a></li>
+            <li><a href="en/partenaires.html" hreflang="en" lang="en"><i class="fas fa-language" aria-hidden="true"></i> English version</a></li>
+        </ul>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Bannière -->
+    <section class="partners-banner">
+        <div class="container">
+            <span class="badge-gold" style="background: #fbc02d; color: #000; padding: 5px 15px; border-radius: 20px; font-weight: bold; margin-bottom: 15px; display: inline-block;">Notre Écosystème</span>
+            <h1 style="font-size: 3rem; margin-bottom: 20px;">L'impact naît de la synergie</h1>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto;">Nous bâtissons des alliances stratégiques avec les institutions publiques, les organisations nationales et les acteurs internationaux pour restaurer les écosystèmes tropicaux de manière durable.</p>
+        </div>
+    </section>
+
+    <!-- Pourquoi s'associer à nous ? -->
+    <section class="value-proposition">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <h2>Pourquoi s'associer à Écosolutions Worldwide ?</h2>
+                <p style="color: #666; font-size: 1.1rem; margin-top: 15px;">En collaborant avec nous, votre institution bénéficie d'une expertise technique pointue et d'un ancrage communautaire garantissant la pérennité des projets.</p>
+            </div>
+
+            <div class="vp-grid">
+                <div class="vp-card">
+                    <h3>Expertise Scientifique & Géomatique</h3>
+                    <p>Accédez à des données fiables. Nous maîtrisons les inventaires dendrométriques, la modélisation statistique avancée et les systèmes d'information géographique (SIG) pour cartographier et évaluer précisément l'impact environnemental.</p>
+                </div>
+                <div class="vp-card">
+                    <h3>Acceptabilité Sociale Garantie</h3>
+                    <p>Nos projets ne sont jamais imposés. Ils reposent sur une grille d'évaluation inclusive co-construite avec les communautés locales, garantissant l'adhésion totale de la société civile à vos initiatives de durabilité.</p>
+                </div>
+                <div class="vp-card">
+                    <h3>Restauration Écologique Rentable</h3>
+                    <p>Nous privilégions la Régénération Naturelle Assistée (RNA). Cette méthode scientifique est moins coûteuse, plus résiliente face aux changements climatiques et préserve mieux la génétique locale que le reboisement classique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Partenaires et Réseaux -->
+    <section class="network-section">
+        <div class="container">
+
+            <!-- 1. PARTENAIRES STRATÉGIQUES -->
+            <div class="network-category">
+                <h3> Partenaires Nationaux</h3>
+                <div class="partner-logos-grid">
+                    <div class="logo-slot">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image.png" alt="Logo Trèfle Green Initiative">
+                        <span class="logo-slot-name">Trèfle Green Initiative</span>
+                    </div>
+                    <div class="logo-slot">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image(1).png?updatedAt=1795980859149" alt="Logo Earthwise Conservation">
+                        <span class="logo-slot-name">Earthwise Conservation</span>
+                    </div>
+                    <div class="logo-slot">
+                        <img src="https://ik.imagekit.io/fphigrgy7/imagejj.png?updatedAt=1795981398250" alt="Logo ALLGREENDD Association">
+                        <span class="logo-slot-name">ALLGREENDD Association</span>
+                    </div>
+					<div class="logo-slot">
+                        <img src=https://ik.imagekit.io/fphigrgy7/imagegg.png alt="Logo ALLGREENDD Association" loading="lazy" decoding="async">
+                        <span class="logo-slot-name">DEUXMO</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="network-category">
+                <h3>Partenaires Gouvernementaux & Institutionnels</h3>
+                <div class="partner-logos-grid">
+                    <div class="logo-slot">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image(4).png?updatedAt=1795981192529" alt="Logo MINFOF Cameroun" loading="lazy" decoding="async">
+                        <span class="logo-slot-name">Ministère des Forêts et de la Faune (MINFOF)</span>
+                    </div>
+                    <div class="logo-slot">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image(5).png?updatedAt=1795981191917" alt="Logo MINEPDED Cameroun" loading="lazy" decoding="async">
+                        <span class="logo-slot-name">Ministère de l'Environnement, de la Protection de la Nature et du Développement Durable (MINEPDED)</span>
+                    </div>
+                </div>
+            </div>
+			
+            <div class="network-category">
+                <h3>Partenaires Internationaux</h3>
+                
+				<div class="partner-logos-grid">
+                    <div class="logo-slot">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image(3).png?updatedAt=1795981031543" alt="Logo Organisation Internationale de la Francophonie (OIF)" loading="lazy" decoding="async">
+                        <span class="logo-slot-name">Organisation Internationale de la Francophonie (OIF)</span>
+                    </div>
+					<div class="logo-slot">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image(2).png?updatedAt=1795980924677" alt="Logo Organisation des Jeunes pour le Bien-Être de l'Environnement" loading="lazy" decoding="async">
+                        <span class="logo-slot-name">Organisation des Jeunes pour le Bien-Être de l'Environnement</span>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Formulaire d'association -->
+    <section class="join-network-section" id="devenir-partenaire">
+        <div class="container">
+            <div class="join-container">
+                <h2 style="text-align: center; margin-bottom: 15px;">Initier un partenariat</h2>
+                <p style="text-align: center; color: #555; margin-bottom: 30px;">Veuillez remplir ce formulaire. Notre direction examinera les opportunités de synergie et vous recontactera rapidement.</p>
+
+                <form id="partnerFormAjax" action="https://formsubmit.co/ajax/ecosolutionsworldwide1@gmail.com" method="POST" class="modern-form">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="Nouvelle demande de Partenariat - Ecosolutions">
+
+                    <div class="form-group">
+                        <label>Nom de votre Organisation / Institution *</label>
+                        <input type="text" name="organisation" required placeholder="Raison sociale">
+                    </div>
+
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                        <div class="form-group" style="flex: 1; min-width: 150px;">
+                            <label>Nom du contact *</label>
+                            <input type="text" name="nom_contact" required placeholder="Votre nom complet">
+                        </div>
+                        <div class="form-group" style="flex: 1; min-width: 150px;">
+                            <label>Fonction *</label>
+                            <input type="text" name="fonction" required placeholder="Directeur, Chercheur, etc.">
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                        <div class="form-group" style="flex: 1; min-width: 150px;">
+                            <label>Email *</label>
+                            <input type="email" name="email" required placeholder="email@domaine.com">
+                        </div>
+                        <div class="form-group" style="flex: 1; min-width: 150px;">
+                            <label>Téléphone</label>
+                            <input type="tel" name="telephone" placeholder="+237 ...">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Type de partenariat envisagé *</label>
+                        <select name="type_partenariat" required>
+                            <option value="">Sélectionnez une option...</option>
+                            <option value="Partenaire Financier / Mécénat">Partenaire Financier / Mécénat</option>
+                            <option value="Partenaire Technique / Terrain">Partenaire Technique / Terrain</option>
+                            <option value="Partenaire Scientifique / Académique">Partenaire Scientifique / Académique</option>
+                            <option value="Autre type de collaboration">Autre type de collaboration</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Détails de votre proposition *</label>
+                        <textarea name="message" rows="4" required placeholder="Décrivez brièvement les objectifs de notre potentielle collaboration..."></textarea>
+                    </div>
+                    
+                    <button type="submit" id="submitBtnPartner" class="btn-gold">Envoyer la demande</button>
+
+                    <div id="successMessagePartner" class="success-message-box">
+                        Votre demande de partenariat a été transmise avec succès. Nous vous contacterons très bientôt.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   <footer class="eco-footer">
+    <i class="fas fa-globe-africa eco-footer-globe" aria-hidden="true"></i>
+
+    <div class="eco-footer-inner">
+        <div class="eco-footer-top">
+            <a href="index.html" class="eco-footer-brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Logo Ecosolutions Worldwide" loading="lazy" decoding="async">
+                <span>Ecosolutions Worldwide</span>
+            </a>
+            <div class="eco-footer-buttons">
+                <a href="nous-rejoindre.html" class="eco-footer-btn">Nous rejoindre</a>
+                <a href="don.html" class="eco-footer-btn">Faire un don</a>
+            </div>
+        </div>
+
+        <div class="eco-footer-cols">
+            <div class="eco-footer-col">
+                <h4>Qui nous sommes</h4>
+                <ul>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="equipe.html">Notre équipe</a></li>
+                    <li><a href="partenaires.html">Nos partenaires</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Nos services</h4>
+                <ul>
+                    <li><a href="services.html">Services &amp; SIG</a></li>
+                    <li><a href="recherche.html">Recherche scientifique</a></li>
+                    <li><a href="referentiel-evaluation.html">Référentiel &amp; Évaluation</a></li>
+                    <li><a href="etudes-diagnostics.html">Études et diagnostics</a></li>
+                    <li><a href="regeneration-naturelle-assistee.html">Régénération naturelle assistée</a></li>
+                    <li><a href="formations-renforcement-capacites.html">Formations et renforcement de capacités</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Ressources</h4>
+                <ul>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="REALISATION.html">Réalisations</a></li>
+                    <li><a href="observatoire.html">Observatoire</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Nous contacter</h4>
+                <p>Dschang, Région de l'Ouest, Cameroun</p>
+                <p>Tél : <a href="tel:+237699346168">+237 699 346 168</a></p>
+                <p><a href="mailto:ecosolutionsworldwide1@gmail.com">ecosolutionsworldwide1@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="eco-footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61567503350663" target="_blank" rel="noopener noreferrer" aria-label="Facebook Écosolutions Worldwide"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/ecosolutions-worldwide/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Écosolutions Worldwide"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <div class="eco-footer-legal">
+        <p>Récépissé N°000089/RDA/F.34/SAAJP — Dschang | NIU : M092518807713F</p>
+        <p>&copy; 2026 Ecosolutions Worldwide — Tous droits réservés | <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+</footer>
+
+    <script src="js/script.js" defer></script>
+    <!-- Script AJAX pour l'envoi du formulaire -->
+    <script>
+        document.getElementById('partnerFormAjax').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            var form = e.target;
+            var data = new FormData(form);
+            var submitBtn = document.getElementById('submitBtnPartner');
+            var successMessage = document.getElementById('successMessagePartner');
+
+            submitBtn.innerHTML = 'Envoi en cours...';
+            submitBtn.disabled = true;
+            submitBtn.style.opacity = '0.7';
+
+            fetch(form.action, {
+                method: form.method,
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    form.reset();
+                    successMessage.style.display = 'block';
+                    submitBtn.innerHTML = 'Envoyer la demande';
+                    submitBtn.disabled = false;
+                    submitBtn.style.opacity = '1';
+
+                    setTimeout(() => {
+                        successMessage.style.display = 'none';
+                    }, 8000);
+                } else {
+                    alert("Une erreur s'est produite. Veuillez réessayer.");
+                    submitBtn.innerHTML = 'Envoyer la demande';
+                    submitBtn.disabled = false;
+                    submitBtn.style.opacity = '1';
+                }
+            }).catch(error => {
+                alert("Erreur de réseau. Veuillez vérifier votre connexion.");
+                submitBtn.innerHTML = 'Envoyer la demande';
+                submitBtn.disabled = false;
+                submitBtn.style.opacity = '1';
+            });
+        });
+    </script>
+</body>
+</html>

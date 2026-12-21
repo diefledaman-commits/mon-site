@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recherche & Innovation - Écosolutions Worldwide</title>
+    <meta name="theme-color" content="#1b5e20">
+    <link rel="canonical" href="https://www.ecosolutionsworldwide.com/recherche.html">
+    <link rel="alternate" hreflang="fr" href="https://www.ecosolutionsworldwide.com/recherche.html">
+    <link rel="alternate" hreflang="en" href="https://www.ecosolutionsworldwide.com/en/recherche.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.ecosolutionsworldwide.com/recherche.html">
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/fphigrgy7/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ECOSOLUTIONS WORLDWIDE">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Recherche &amp; Innovation - Écosolutions Worldwide">
+    <meta property="og:description" content="Écosolutions Worldwide développe la recherche-action écologique, l&#x27;évaluation participative de la restauration et la valorisation des innovations environnementales.">
+    <meta property="og:url" content="https://www.ecosolutionsworldwide.com/recherche.html">
+    <meta property="og:image" content="https://ik.imagekit.io/fphigrgy7/image1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="Écosolutions Worldwide développe la recherche-action écologique, l'évaluation participative de la restauration et la valorisation des innovations environnementales.">
+    
+    <!-- Icônes & Polices -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+
+    <style>
+        /* Styles spécifiques à la page Recherche & Innovation */
+        .innovation-banner {
+            background: linear-gradient(rgba(10, 30, 15, 0.85), rgba(10, 30, 15, 0.85)), url('https://ik.imagekit.io/fphigrgy7/image2.jpg') center/cover;
+            color: white;
+            padding: 85px 0;
+            text-align: center;
+        }
+
+        .innovation-intro {
+            padding: 65px 0;
+            background-color: #f8f9fa;
+        }
+
+        .intro-text-box {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        /* Axes de recherche-action */
+        .research-axes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-top: 35px;
+        }
+        .axis-card {
+            background: #ffffff;
+            padding: 28px 24px;
+            border-radius: 12px;
+            border-left: 4px solid #1b4332;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+        }
+        .axis-card i {
+            font-size: 1.6rem;
+            color: #27ae60;
+            margin-bottom: 12px;
+        }
+        .axis-card h3 {
+            color: #1b4332;
+            font-size: 1.15rem;
+            margin: 0 0 10px;
+        }
+        .axis-card p {
+            color: #555;
+            font-size: 0.93rem;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        /* Grille des étapes de valorisation */
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 55px;
+        }
+
+        .step-card {
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            position: relative;
+            border-top: 4px solid #28a745;
+            transition: transform 0.3s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: #fbc02d;
+            color: #000;
+            font-size: 1.5rem;
+            font-weight: 800;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: -65px auto 20px auto;
+            box-shadow: 0 4px 10px rgba(251,192,45,0.4);
+        }
+
+        /* Encart Publications & Travaux */
+        .publications-bar {
+            background: #1b4332;
+            color: #ffffff;
+            padding: 40px 35px;
+            border-radius: 14px;
+            margin-top: 50px;
+        }
+        .publications-bar h3 {
+            color: #fbc02d;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .pub-item {
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.14);
+        }
+        .pub-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .pub-tag {
+            display: inline-block;
+            background: rgba(251, 192, 45, 0.2);
+            color: #fbc02d;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        /* Formulaire de soumission de projet */
+        .submission-section {
+            padding: 80px 0;
+            background: #ffffff;
+        }
+
+        .submission-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            align-items: flex-start;
+        }
+
+        .submission-content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .submission-form-wrapper {
+            flex: 1;
+            min-width: 300px;
+            background: #f4f7f6;
+            padding: 40px;
+            border-radius: 10px;
+            border: 1px solid #e0e0e0;
+        }
+        .modern-form input, .modern-form select, .modern-form textarea {
+            width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit; font-size: 1rem;
+        }
+        
+        .btn-gold-submit {
+            background-color: #fbc02d; color: #000; font-weight: bold; padding: 15px 30px; border: none; border-radius: 5px; cursor: pointer; width: 100%; transition: 0.3s; font-size: 1.05rem;
+        }
+        .btn-gold-submit:hover { background-color: #fdd835; transform: translateY(-2px); }
+
+        .success-message-box {
+            display: none;
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border: 1px solid #c8e6c9;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: 500;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }</style>
+	<style>
+    @media (max-width: 768px) { .eco-footer-globe { font-size: 13.75rem; right: -50px; } .eco-footer-top { margin-bottom: 35px; } }</style>
+</head>
+<body>
+
+    <!-- Barre de Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Logo Écosolutions Worldwide" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Ecosolutions</span>
+                    <span class="brand-sub">Worldwide</span>
+                </div>
+            </a>
+            <!-- Navigation principale : structurée avec sous-menus -->
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li class="has-dropdown">
+                    <a href="about.html">L'Organisation <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="partenaires.html">Partenaires</a></li>
+                        <li><a href="nous-rejoindre.html">Nous rejoindre</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="services.html" class="active">Expertise &amp; SIG <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html">Services &amp; SIG</a></li>
+                        <li><a href="recherche.html" class="active" aria-current="page">Recherche scientifique</a></li>
+                        <li><a href="referentiel-evaluation.html">Référentiel &amp; Évaluation</a></li>
+                        <li><a href="etudes-diagnostics.html">Études et diagnostics</a></li>
+                        <li><a href="regeneration-naturelle-assistee.html">Régénération naturelle assistée</a></li>
+                        <li><a href="formations-renforcement-capacites.html">Formations et renforcement de capacités</a></li>
+                    </ul>
+                </li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="REALISATION.html">Réalisations</a></li>
+                <li class="has-dropdown">
+                    <a href="observatoire.html">Ressources <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="observatoire.html">Observatoire</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="don.html" class="nav-don" title="Faire un don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> <span class="nav-don-label">Faire un don</span></a>
+                <a href="en/recherche.html" class="lang-switch" hreflang="en" lang="en" title="English version" aria-label="Switch to English"><span class="is-current">FR</span><span>EN</span></a>
+                <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu Mobile compatible avec script.js -->
+    <aside class="mobile-menu" id="mobileMenu" aria-label="Navigation mobile">
+        <div class="mobile-menu-header">
+            <span>Navigation</span>
+            <button class="close-btn" id="closeMenu" type="button" aria-label="Fermer le menu">&times;</button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li class="mobile-group-title">L'Organisation</li>
+            <li><a href="about.html" class="mobile-sublink">À propos</a></li>
+            <li><a href="equipe.html" class="mobile-sublink">Équipe</a></li>
+            <li><a href="partenaires.html" class="mobile-sublink">Partenaires</a></li>
+            <li><a href="nous-rejoindre.html" class="mobile-sublink">Nous rejoindre</a></li>
+            <li class="mobile-group-title">Expertise &amp; SIG</li>
+            <li><a href="services.html" class="mobile-sublink">Services &amp; SIG</a></li>
+            <li><a href="recherche.html" class="mobile-sublink" aria-current="page">Recherche scientifique</a></li>
+            <li><a href="referentiel-evaluation.html" class="mobile-sublink">Référentiel &amp; Évaluation</a></li>
+            <li><a href="etudes-diagnostics.html" class="mobile-sublink">Études et diagnostics</a></li>
+            <li><a href="regeneration-naturelle-assistee.html" class="mobile-sublink">Régénération naturelle assistée</a></li>
+            <li><a href="formations-renforcement-capacites.html" class="mobile-sublink">Formations et renforcement de capacités</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="REALISATION.html">Réalisations</a></li>
+            <li class="mobile-group-title">Ressources</li>
+            <li><a href="observatoire.html" class="mobile-sublink">Observatoire</a></li>
+            <li><a href="publications.html" class="mobile-sublink">Publications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        <li><a href="don.html" class="mobile-don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Faire un don</a></li>
+            <li><a href="en/recherche.html" hreflang="en" lang="en"><i class="fas fa-language" aria-hidden="true"></i> English version</a></li>
+        </ul>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Bannière de la page -->
+    <section class="innovation-banner">
+        <div class="container">
+            <span class="badge-gold" style="background: #fbc02d; color: #000; padding: 6px 16px; border-radius: 20px; font-weight: bold; margin-bottom: 15px; display: inline-block;">Recherche-Action & Innovation Écologique</span>
+            <h1 style="font-size: 2.7rem; margin-bottom: 18px;">De la science écologique à l'impact mesurable sur le terrain</h1>
+            <p style="font-size: 1.15rem; max-width: 820px; margin: 0 auto; line-height: 1.7;">Nous produisons des connaissances appliquées, développons des outils participatifs d'évaluation et accompagnons le transfert des innovations scientifiques vers les territoires.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 1 : Axes de Recherche-Action -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="badge-gold">Chantiers Scientifiques</span>
+                <h2>Nos 4 Axes de Recherche-Action</h2>
+                <p>Nos travaux s'articulent autour de problématiques concrètes rencontrées dans la conservation et la restauration des écosystèmes tropicaux.</p>
+            </div>
+
+            <div class="research-axes-grid">
+                <div class="axis-card">
+                    <h3>Évaluation Participative de la Restauration</h3>
+                    <p>Co-construction d'une grille d'évaluation multicritère associant chercheurs, institutions publiques, société civile et communautés pour mesurer objectivement la qualité écologique des projets.</p>
+                </div>
+                <div class="axis-card">
+                    <h3>Écologie Végétale & Dynamique Forestière</h3>
+                    <p>Étude de la croissance, de la survie et de l'allocation de biomasse des espèces locales, analyse de la régénération naturelle et estimation des stocks de carbone.</p>
+                </div>
+                <div class="axis-card">
+                    <h3>Télédétection & Modélisation Spatiale</h3>
+                    <p>Suivi spatio-temporel du couvert forestier, analyse de la dégradation des terres par indices spectraux (NDVI, NDMI, NBR) et conception d'outils cartographiques d'aide à la décision.</p>
+                </div>
+                <div class="axis-card">
+                    <h3>Agroécologie & Phytoremédiation des Sols</h3>
+                    <p>Expérimentation de systèmes agroforestiers résilients, caractérisation physico-chimique des sols et solutions biologiques de réhabilitation des terres dégradées.</p>
+                </div>
+            </div>
+
+            <!-- Travaux & Contributions -->
+            <div class="publications-bar">
+                <h3> Travaux & Contributions Scientifiques de l'Équipe</h3>
+                <div class="pub-item">
+                    <span class="pub-tag">Publication Scientifique</span>
+                    <p style="margin: 4px 0 0; line-height: 1.6;"> Bientot disponible</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 : Valorisation des Innovations -->
+    <section class="innovation-intro">
+        <div class="container">
+            <div class="intro-text-box">
+                <span class="badge-gold">Passerelle Laboratoire — Terrain</span>
+                <h2 style="margin: 10px 0 20px; color: #1b4332;">La science ne doit pas rester uniquement dans les laboratoires</h2>
+                <p>Face à la dégradation des sols, à l'érosion de la biodiversité et aux pressions climatiques, les publications académiques gagnent toute leur portée lorsqu'elles sont traduites en outils opérationnels. <strong>Écosolutions Worldwide</strong> agit comme une passerelle entre le monde de la recherche et les acteurs de terrain.</p>
+                <p>Chercheurs, doctorants, étudiants en fin de cycle, ingénieurs ou porteurs de solutions techniques : si vous avez développé une méthodologie de restauration, un protocole agroécologique ou un outil géospatial pertinent, <strong>nous offrons un cadre collaboratif pour l'expérimenter, le documenter et le déployer</strong>.</p>
+            </div>
+
+            <!-- Les 3 étapes de valorisation -->
+            <div class="process-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 style="margin-bottom: 15px; color: #1b4332;">Analyse Scientifique</h3>
+                    <p style="color: #555; font-size: 0.95rem; line-height: 1.6;">Notre collège scientifique examine la pertinence écologique, la faisabilité technique (SIG, biométrie, écologie végétale) et l'adéquation de votre approche aux conditions locales.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 style="margin-bottom: 15px; color: #1b4332;">Co-construction Inclusive</h3>
+                    <p style="color: #555; font-size: 0.95rem; line-height: 1.6;">Nous intégrons la solution dans un protocole participatif associant chercheurs, institutions, société civile et communautés locales afin de favoriser son appropriation territoriale.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 style="margin-bottom: 15px; color: #1b4332;">Expérimentation & Suivi</h3>
+                    <p style="color: #555; font-size: 0.95rem; line-height: 1.6;">Nous mobilisons nos dispositifs de terrain, nos outils de collecte mobile et notre suivi satellitaire pour tester la solution et mesurer objectivement ses résultats.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 : Formulaire de soumission -->
+    <section class="submission-section" id="soumettre-projet">
+        <div class="container submission-container">
+            
+            <div class="submission-content">
+                <span class="badge-gold">Appel à Collaboration Scientifique</span>
+                <h2 style="font-size: 2rem; margin: 10px 0 20px; color: #1b4332;">Soumettez une proposition de recherche ou d'innovation</h2>
+                <p style="font-size: 1.05rem; color: #555; margin-bottom: 28px; line-height: 1.7;">Vous disposez d'une approche expérimentale, d'un protocole de suivi ou d'une technologie appliquée à la restauration des écosystèmes ? Présentez-la à notre pôle scientifique.</p>
+                
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 20px; display: flex; align-items: flex-start; gap: 14px;">
+                        <div>
+                            <strong style="display: block; font-size: 1.05rem; color: #1b4332; margin-bottom: 4px;">Régénération Naturelle Assistée (RNA) & Sylviculture</strong>
+                            <span style="color: #666; font-size: 0.95rem;">Itinéraires techniques adaptés aux espèces locales et suivi de survie post-plantation.</span>
+                        </div>
+                    </li>
+                    <li style="margin-bottom: 20px; display: flex; align-items: flex-start; gap: 14px;">
+                        <div>
+                            <strong style="display: block; font-size: 1.05rem; color: #1b4332; margin-bottom: 4px;">Géomatique, Télédétection & Biostatistique</strong>
+                            <span style="color: #666; font-size: 0.95rem;">Algorithmes de suivi spatial, indices de végétation et modélisation écologique sous R ou Python.</span>
+                        </div>
+                    </li>
+                    <li style="margin-bottom: 20px; display: flex; align-items: flex-start; gap: 14px;">
+                        <div>
+                            <strong style="display: block; font-size: 1.05rem; color: #1b4332; margin-bottom: 4px;">Agroécologie, Sols & Phytoremédiation</strong>
+                            <span style="color: #666; font-size: 0.95rem;">Réhabilitation des sols dégradés, biofertilisants et gestion durable des bassins versants.</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Formulaire AJAX -->
+            <div class="submission-form-wrapper">
+                <h3 style="margin-bottom: 25px; text-align: center; color: #1b4332;">Fiche de Proposition Scientifique</h3>
+                
+                <form id="innovationFormAjax" action="https://formsubmit.co/ajax/ecosolutionsworldwide1@gmail.com" method="POST" class="modern-form">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="Nouvelle soumission Recherche & Innovation - Ecosolutions">
+
+                    <div class="form-group">
+                        <label>Nom complet & Qualité (ex: Chercheur, Doctorant, Ingénieur) *</label>
+                        <input type="text" name="nom" required placeholder="Votre nom complet">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Institution / Laboratoire / Université (Optionnel)</label>
+                        <input type="text" name="institution" placeholder="Affiliation académique ou technique">
+                    </div>
+
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                        <div class="form-group" style="flex: 1; min-width: 150px;">
+                            <label>Email *</label>
+                            <input type="email" name="email" required placeholder="email@domaine.com">
+                        </div>
+                        <div class="form-group" style="flex: 1; min-width: 150px;">
+                            <label>WhatsApp / Téléphone</label>
+                            <input type="tel" name="telephone" placeholder="+237 ...">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Domaine de la proposition *</label>
+                        <select name="domaine" required>
+                            <option value="">Sélectionnez un domaine...</option>
+                            <option value="Restauration & Écologie Végétale">Restauration & Écologie Végétale</option>
+                            <option value="Évaluation & Référentiels de Qualité">Évaluation & Référentiels de Qualité</option>
+                            <option value="Géomatique & Télédétection">Géomatique & Télédétection</option>
+                            <option value="Agriculture Durable & Sols">Agriculture Durable & Sols</option>
+                            <option value="Autre technologie environnementale">Autre technologie environnementale</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Résumé scientifique & modalités d'application *</label>
+                        <textarea name="description" rows="5" required placeholder="Présentez le problème écologique ciblé, la méthodologie proposée, les résultats préliminaires et les besoins d'expérimentation sur le terrain..."></textarea>
+                    </div>
+                    
+                    <button type="submit" id="submitBtnInnovation" class="btn-gold-submit">Soumettre ma proposition</button>
+
+                    <!-- Message de succès caché -->
+                    <div id="successMessageInnovation" class="success-message-box">
+                        Votre proposition a été transmise avec succès. Notre pôle scientifique l'examinera et vous contactera prochainement.
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="eco-footer">
+    <i class="fas fa-globe-africa eco-footer-globe" aria-hidden="true"></i>
+
+    <div class="eco-footer-inner">
+        <div class="eco-footer-top">
+            <a href="index.html" class="eco-footer-brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Logo Ecosolutions Worldwide">
+                <span>Ecosolutions Worldwide</span>
+            </a>
+            <div class="eco-footer-buttons">
+                <a href="nous-rejoindre.html" class="eco-footer-btn">Nous rejoindre</a>
+                <a href="don.html" class="eco-footer-btn">Faire un don</a>
+            </div>
+        </div>
+
+        <div class="eco-footer-cols">
+            <div class="eco-footer-col">
+                <h4>Qui nous sommes</h4>
+                <ul>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="equipe.html">Notre équipe</a></li>
+                    <li><a href="partenaires.html">Nos partenaires</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Nos services</h4>
+                <ul>
+                    <li><a href="services.html">Services &amp; SIG</a></li>
+                    <li><a href="recherche.html">Recherche scientifique</a></li>
+                    <li><a href="referentiel-evaluation.html">Référentiel &amp; Évaluation</a></li>
+                    <li><a href="etudes-diagnostics.html">Études et diagnostics</a></li>
+                    <li><a href="regeneration-naturelle-assistee.html">Régénération naturelle assistée</a></li>
+                    <li><a href="formations-renforcement-capacites.html">Formations et renforcement de capacités</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Ressources</h4>
+                <ul>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="REALISATION.html">Réalisations</a></li>
+                    <li><a href="observatoire.html">Observatoire</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Nous contacter</h4>
+                <p>Dschang, Région de l'Ouest, Cameroun</p>
+                <p>Tél : <a href="tel:+237699346168">+237 699 346 168</a></p>
+                <p><a href="mailto:ecosolutionsworldwide1@gmail.com">ecosolutionsworldwide1@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="eco-footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61567503350663" target="_blank" rel="noopener noreferrer" aria-label="Facebook Écosolutions Worldwide"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/ecosolutions-worldwide/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Écosolutions Worldwide"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <div class="eco-footer-legal">
+        <p>Récépissé N°000089/RDA/F.34/SAAJP — Dschang | NIU : M092518807713F</p>
+        <p>&copy; 2026 Ecosolutions Worldwide — Tous droits réservés | <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+</footer>
+
+    <script src="js/script.js" defer></script>
+
+    <!-- Script AJAX pour l'envoi du formulaire -->
+    <script>
+        document.getElementById('innovationFormAjax').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            var form = e.target;
+            var data = new FormData(form);
+            var submitBtn = document.getElementById('submitBtnInnovation');
+            var successMessage = document.getElementById('successMessageInnovation');
+
+            submitBtn.innerHTML = 'Traitement en cours...';
+            submitBtn.disabled = true;
+            submitBtn.style.opacity = '0.7';
+
+            fetch(form.action, {
+                method: form.method,
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    form.reset();
+                    successMessage.style.display = 'block';
+                    submitBtn.innerHTML = 'Soumettre ma proposition';
+                    submitBtn.disabled = false;
+                    submitBtn.style.opacity = '1';
+
+                    setTimeout(() => {
+                        successMessage.style.display = 'none';
+                    }, 8000);
+                } else {
+                    alert("Une erreur s'est produite lors de l'envoi. Veuillez réessayer.");
+                    submitBtn.innerHTML = 'Soumettre ma proposition';
+                    submitBtn.disabled = false;
+                    submitBtn.style.opacity = '1';
+                }
+            }).catch(error => {
+                alert("Erreur de réseau. Veuillez vérifier votre connexion.");
+                submitBtn.innerHTML = 'Soumettre ma proposition';
+                submitBtn.disabled = false;
+                submitBtn.style.opacity = '1';
+            });
+        });
+    </script>
+</body>
+</html>

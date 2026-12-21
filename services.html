@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Expertises & Services SIG - Écosolutions Worldwide</title>
+    <meta name="theme-color" content="#1b5e20">
+    <link rel="canonical" href="https://www.ecosolutionsworldwide.com/services.html">
+    <link rel="alternate" hreflang="fr" href="https://www.ecosolutionsworldwide.com/services.html">
+    <link rel="alternate" hreflang="en" href="https://www.ecosolutionsworldwide.com/en/services.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.ecosolutionsworldwide.com/services.html">
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/fphigrgy7/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ECOSOLUTIONS WORLDWIDE">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Nos Expertises &amp; Services SIG - Écosolutions Worldwide">
+    <meta property="og:description" content="Découvrez les 4 pôles d&#x27;expertise d&#x27;Écosolutions Worldwide : recherche-action et évaluation, diagnostic écologique et restauration, géomatique SIG et développement territorial.">
+    <meta property="og:url" content="https://www.ecosolutionsworldwide.com/services.html">
+    <meta property="og:image" content="https://ik.imagekit.io/fphigrgy7/image1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="Découvrez les 4 pôles d'expertise d'Écosolutions Worldwide : recherche-action et évaluation, diagnostic écologique et restauration, géomatique SIG et développement territorial.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <style>
+        /* Styles spécifiques pour la page Services */
+        .services-grid-modern {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+            gap: 35px;
+            margin-top: 40px;
+        }
+        @media (max-width: 540px) {
+            .services-grid-modern {
+                grid-template-columns: 1fr;
+            }
+        }
+        .service-card-modern {
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #eef2f0;
+        }
+        .service-card-modern:hover {
+            transform: translateY(-5px);
+        }
+        .service-img-wrapper {
+            width: 100%;
+            height: 220px;
+            background-color: #e9ecef;
+            position: relative;
+        }
+        .service-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .service-img-wrapper .pole-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(27, 67, 50, 0.92);
+            color: #f4b400;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .service-img-wrapper .icon-overlay {
+            position: absolute;
+            bottom: -22px;
+            right: 22px;
+            background: #27ae60;
+            color: #fff;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(39,174,96,0.3);
+        }
+        .service-content {
+            padding: 32px 26px 28px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .service-content h3 {
+            font-size: 1.35rem;
+            color: #1b4332;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+        .service-content p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            margin-bottom: 20px;
+        }
+        .service-bubbles {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-top: auto;
+        }
+        .bubble {
+            background: #f4fbf7;
+            color: #1b5e20;
+            padding: 6px 13px;
+            border-radius: 20px;
+            font-size: 0.83rem;
+            font-weight: 600;
+            border: 1px solid #d1f2de;
+        }
+
+        /* Section Livrables & Publics Cibles */
+        .deliverables-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+            margin-top: 30px;
+        }
+        .deliverable-card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            border-top: 4px solid #f4b400;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+        .deliverable-card i {
+            font-size: 1.6rem;
+            color: #1b4332;
+            margin-bottom: 12px;
+        }
+        .deliverable-card h4 {
+            color: #1b4332;
+            margin: 0 0 8px;
+            font-size: 1.05rem;
+        }
+        .deliverable-card p {
+            color: #555;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .audience-bar {
+            background: #1b4332;
+            color: #ffffff;
+            padding: 35px;
+            border-radius: 14px;
+            margin-top: 45px;
+        }
+        .audience-bar h3 {
+            color: #f4b400;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.25rem;
+        }
+        .audience-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .audience-tag {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+        }</style>
+	<style>
+    @media (max-width: 768px) { .eco-footer-globe { font-size: 13.75rem; right: -50px; } .eco-footer-top { margin-bottom: 35px; } }</style>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Logo Écosolutions Worldwide" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Ecosolutions</span>
+                    <span class="brand-sub">Worldwide</span>
+                </div>
+            </a>
+            <!-- Navigation principale : structurée avec sous-menus -->
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li class="has-dropdown">
+                    <a href="about.html">L'Organisation <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="partenaires.html">Partenaires</a></li>
+                        <li><a href="nous-rejoindre.html">Nous rejoindre</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="services.html" class="active">Expertise &amp; SIG <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html" class="active" aria-current="page">Services &amp; SIG</a></li>
+                        <li><a href="recherche.html">Recherche scientifique</a></li>
+                        <li><a href="referentiel-evaluation.html">Référentiel &amp; Évaluation</a></li>
+                        <li><a href="etudes-diagnostics.html">Études et diagnostics</a></li>
+                        <li><a href="regeneration-naturelle-assistee.html">Régénération naturelle assistée</a></li>
+                        <li><a href="formations-renforcement-capacites.html">Formations et renforcement de capacités</a></li>
+                    </ul>
+                </li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="REALISATION.html">Réalisations</a></li>
+                <li class="has-dropdown">
+                    <a href="observatoire.html">Ressources <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="observatoire.html">Observatoire</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="don.html" class="nav-don" title="Faire un don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> <span class="nav-don-label">Faire un don</span></a>
+                <a href="en/services.html" class="lang-switch" hreflang="en" lang="en" title="English version" aria-label="Switch to English"><span class="is-current">FR</span><span>EN</span></a>
+                <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> +237 699 346 168
+                </a>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu Mobile compatible avec script.js -->
+    <aside class="mobile-menu" id="mobileMenu" aria-label="Navigation mobile">
+        <div class="mobile-menu-header">
+            <span>Navigation</span>
+            <button class="close-btn" id="closeMenu" type="button" aria-label="Fermer le menu">&times;</button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li class="mobile-group-title">L'Organisation</li>
+            <li><a href="about.html" class="mobile-sublink">À propos</a></li>
+            <li><a href="equipe.html" class="mobile-sublink">Équipe</a></li>
+            <li><a href="partenaires.html" class="mobile-sublink">Partenaires</a></li>
+            <li><a href="nous-rejoindre.html" class="mobile-sublink">Nous rejoindre</a></li>
+            <li class="mobile-group-title">Expertise &amp; SIG</li>
+            <li><a href="services.html" class="mobile-sublink" aria-current="page">Services &amp; SIG</a></li>
+            <li><a href="recherche.html" class="mobile-sublink">Recherche scientifique</a></li>
+            <li><a href="referentiel-evaluation.html" class="mobile-sublink">Référentiel &amp; Évaluation</a></li>
+            <li><a href="etudes-diagnostics.html" class="mobile-sublink">Études et diagnostics</a></li>
+            <li><a href="regeneration-naturelle-assistee.html" class="mobile-sublink">Régénération naturelle assistée</a></li>
+            <li><a href="formations-renforcement-capacites.html" class="mobile-sublink">Formations et renforcement de capacités</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="REALISATION.html">Réalisations</a></li>
+            <li class="mobile-group-title">Ressources</li>
+            <li><a href="observatoire.html" class="mobile-sublink">Observatoire</a></li>
+            <li><a href="publications.html" class="mobile-sublink">Publications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        <li><a href="don.html" class="mobile-don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Faire un don</a></li>
+            <li><a href="en/services.html" hreflang="en" lang="en"><i class="fas fa-language" aria-hidden="true"></i> English version</a></li>
+        </ul>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <section class="page-banner">
+        <div class="container">
+            <span class="badge-gold">Nos Expertises Techniques & Scientifiques</span>
+            <h1>Ingénierie Écologique, Géomatique & Recherche-Action</h1>
+            <p>Nous mobilisons nos compétences scientifiques, nos outils spatiaux et notre ancrage de terrain pour concevoir, diagnostiquer, exécuter et évaluer les interventions environnementales.</p>
+        </div>
+    </section>
+
+    <!-- Section Principale des Services restructurée en 4 Pôles -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="badge-gold">Architecture de Compétences</span>
+                <h2>Nos 4 Pôles d'Expertise Complémentaires</h2>
+                <p>Une offre structurée pour répondre aux besoins des institutions, collectivités, ONG, programmes de recherche et porteurs de projets.</p>
+            </div>
+
+            <div class="services-grid-modern">
+
+                <!-- PÔLE 1 : RECHERCHE, ÉVALUATION & INNOVATION ÉCOLOGIQUE -->
+                <div class="service-card-modern">
+                    <div class="service-img-wrapper">
+                        <span class="pole-tag">Expertise 01</span>
+                        <img src="https://ik.imagekit.io/fphigrgy7/image9.jpg" alt="Recherche, évaluation et innovation écologique">
+                        <div class="icon-overlay"><i class="fas fa-microscope"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Recherche, Évaluation & Innovation Écologique</h3>
+                        <p>Conception de protocoles scientifiques, élaboration participative de référentiels d'évaluation et analyse biostatistique pour mesurer l'efficacité réelle des projets environnementaux.</p>
+                        <div class="service-bubbles">
+                            <span class="bubble">Co-construction de grilles d'évaluation</span>
+                            <span class="bubble">Audit scientifique de projets</span>
+                            <span class="bubble">Analyse biostatistique (R / Modélisation)</span>
+                            <span class="bubble">Études de faisabilité écologique</span>
+                            <span class="bubble">Montage de dossiers techniques & climat</span>
+                            <span class="bubble">Organisation d'ateliers multi-acteurs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PÔLE 2 : DIAGNOSTIC ÉCOLOGIQUE & INGÉNIERIE DE RESTAURATION -->
+                <div class="service-card-modern">
+                    <div class="service-img-wrapper">
+                        <span class="pole-tag">Expertise 02</span>
+                        <img src="https://ik.imagekit.io/fphigrgy7/image5.jpg" alt="Diagnostic écologique et ingénierie de restauration">
+                        <div class="icon-overlay"><i class="fas fa-tree"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Diagnostic Écologique & Ingénierie de Restauration</h3>
+                        <p>Caractérisation fine de l'état des écosystèmes avant intervention et déploiement d'itinéraires techniques adaptés aux conditions stationnelles et aux espèces locales.</p>
+                        <div class="service-bubbles">
+                            <span class="bubble">Inventaires floristiques & faunistiques</span>
+                            <span class="bubble">Estimation des stocks de carbone</span>
+                            <span class="bubble">Régénération Naturelle Assistée (RNA)</span>
+                            <span class="bubble">Reboisement & pépinières communautaires</span>
+                            <span class="bubble">Restauration des zones humides</span>
+                            <span class="bubble">Phytoremédiation & diagnostic des sols</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PÔLE 3 : GÉOMATIQUE & INTELLIGENCE ENVIRONNEMENTALE -->
+                <div class="service-card-modern">
+                    <div class="service-img-wrapper">
+                        <span class="pole-tag">Expertise 03</span>
+                        <img src="https://ik.imagekit.io/fphigrgy7/image6.jpg" alt="Géomatique et intelligence environnementale">
+                        <div class="icon-overlay"><i class="fas fa-satellite-dish"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Géomatique & Intelligence Environnementale</h3>
+                        <p>Exploitation de la cartographie SIG, de la télédétection satellitaire et de la collecte mobile pour diagnostiquer, planifier et suivre les dynamiques territoriales.</p>
+                        <div class="service-bubbles">
+                            <span class="bubble">Cartographie SIG & plans d'aménagement</span>
+                            <span class="bubble">Télédétection (Sentinel-2, Landsat, NDVI)</span>
+                            <span class="bubble">Suivi spatio-temporel du couvert forestier</span>
+                            <span class="bubble">Collecte mobile (KoboToolbox, ODK, GPS)</span>
+                            <span class="bubble">Modélisation de la dégradation des terres</span>
+                            <span class="bubble">Bases de données spatiales & WebGIS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PÔLE 4 : DÉVELOPPEMENT TERRITORIAL & RENFORCEMENT DES CAPACITÉS -->
+                <div class="service-card-modern">
+                    <div class="service-img-wrapper">
+                        <span class="pole-tag">Expertise 04</span>
+                        <img src="https://ik.imagekit.io/fphigrgy7/image7.jpg" alt="Développement territorial et renforcement des capacités" loading="lazy" decoding="async">
+                        <div class="icon-overlay"><i class="fas fa-seedling"></i></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Développement Territorial & Renforcement des Capacités</h3>
+                        <p>Accompagnement des communes, coopératives et communautés dans la transition agroécologique, la gestion durable des ressources et la montée en compétences techniques.</p>
+                        <div class="service-bubbles">
+                            <span class="bubble">Systèmes agroforestiers durables</span>
+                            <span class="bubble">Aménagement de bassins versants</span>
+                            <span class="bubble">Formation en SIG & inventaires de terrain</span>
+                            <span class="bubble">Biofertilisants & lutte intégrée</span>
+                            <span class="bubble">Éducation environnementale & jardins scolaires</span>
+                            <span class="bubble">Appui aux plans communaux de développement</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Section Livrables Concrets -->
+            <div style="margin-top: 70px;">
+                <div class="section-title text-center">
+                    <span class="badge-gold">Garantie de Qualité</span>
+                    <h2>Ce que nous livrons à nos partenaires et clients</h2>
+                    <p>Chaque prestation donne lieu à des livrables documentés, vérifiables et directement exploitables.</p>
+                </div>
+
+                <div class="deliverables-grid">
+                    <div class="deliverable-card">
+                        <i class="fas fa-file-alt"></i>
+                        <h4>Rapports de Diagnostic</h4>
+                        <p>Études de référence sur la flore, les sols, le carbone, les pressions anthropiques et la faisabilité technique des sites.</p>
+                    </div>
+                    <div class="deliverable-card">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h4>Atlas & Couches SIG</h4>
+                        <p>Cartes thématiques haute résolution, fichiers géoréférencés (Shapefile, GeoPackage) et tableaux de suivi satellitaire.</p>
+                    </div>
+                    <div class="deliverable-card">
+                        <i class="fas fa-clipboard-check"></i>
+                        <h4>Plans & Grilles d'Évaluation</h4>
+                        <p>Itinéraires techniques de restauration, indicateurs de suivi périodique et grilles d'évaluation co-construites avec les parties prenantes.</p>
+                    </div>
+                    <div class="deliverable-card">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <h4>Modules de Formation</h4>
+                        <p>Ateliers pratiques sur la création de pépinières, l'agroforesterie, l'utilisation du GPS, de KoboToolbox et de QGIS.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bandeau Publics Cibles -->
+            <div class="audience-bar">
+                <h3><i class="fas fa-users"></i> Qui peut mobiliser nos expertises ?</h3>
+                <div class="audience-tags">
+                    <span class="audience-tag">Collectivités Territoriales (Communes)</span>
+                    <span class="audience-tag">ONG & Associations de conservation</span>
+                    <span class="audience-tag">Instituts de recherche & Universités</span>
+                    <span class="audience-tag">Programmes & Projets de développement</span>
+                    <span class="audience-tag">Coopératives agricoles & Producteurs</span>
+                    <span class="audience-tag">Entreprises engagées (RSE / Compensation)</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Box Devis / Appel -->
+    <section class="section">
+        <div class="container">
+            <div class="quote-callout">
+                <h2>Besoin d'un diagnostic écologique, d'une cartographie SIG ou d'un appui technique ?</h2>
+                <p>Présentez-nous vos termes de référence ou vos besoins de terrain : notre équipe basée à Dschang vous répond avec une proposition méthodologique adaptée.</p>
+                <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 20px;">
+                    <a href="contact.html" class="btn btn-gold"><i class="fas fa-envelope-open-text"></i> Demander une prestation / un devis</a>
+                    <a href="https://wa.me/237699346168?text=Bonjour,%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20expertises" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Échanger sur WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="eco-footer">
+    <i class="fas fa-globe-africa eco-footer-globe" aria-hidden="true"></i>
+
+    <div class="eco-footer-inner">
+        <div class="eco-footer-top">
+            <a href="index.html" class="eco-footer-brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Logo Ecosolutions Worldwide" loading="lazy" decoding="async">
+                <span>Ecosolutions Worldwide</span>
+            </a>
+            <div class="eco-footer-buttons">
+                <a href="nous-rejoindre.html" class="eco-footer-btn">Nous rejoindre</a>
+                <a href="don.html" class="eco-footer-btn">Faire un don</a>
+            </div>
+        </div>
+
+        <div class="eco-footer-cols">
+            <div class="eco-footer-col">
+                <h4>Qui nous sommes</h4>
+                <ul>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="equipe.html">Notre équipe</a></li>
+                    <li><a href="partenaires.html">Nos partenaires</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Nos services</h4>
+                <ul>
+                    <li><a href="services.html">Services &amp; SIG</a></li>
+                    <li><a href="recherche.html">Recherche scientifique</a></li>
+                    <li><a href="referentiel-evaluation.html">Référentiel &amp; Évaluation</a></li>
+                    <li><a href="etudes-diagnostics.html">Études et diagnostics</a></li>
+                    <li><a href="regeneration-naturelle-assistee.html">Régénération naturelle assistée</a></li>
+                    <li><a href="formations-renforcement-capacites.html">Formations et renforcement de capacités</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Ressources</h4>
+                <ul>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="REALISATION.html">Réalisations</a></li>
+                    <li><a href="observatoire.html">Observatoire</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Nous contacter</h4>
+                <p>Dschang, Région de l'Ouest, Cameroun</p>
+                <p>Tél : <a href="tel:+237699346168">+237 699 346 168</a></p>
+                <p><a href="mailto:ecosolutionsworldwide1@gmail.com">ecosolutionsworldwide1@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="eco-footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61567503350663" target="_blank" rel="noopener noreferrer" aria-label="Facebook Écosolutions Worldwide"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/ecosolutions-worldwide/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Écosolutions Worldwide"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <div class="eco-footer-legal">
+        <p>Récépissé N°000089/RDA/F.34/SAAJP — Dschang | NIU : M092518807713F</p>
+        <p>&copy; 2026 Ecosolutions Worldwide — Tous droits réservés | <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+</footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

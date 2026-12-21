@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Achievements &amp; Field Evidence - Ecosolutions Worldwide</title>
+    <meta name="theme-color" content="#1b5e20">
+    <link rel="canonical" href="https://www.ecosolutionsworldwide.com/en/REALISATION.html">
+    <link rel="alternate" hreflang="fr" href="https://www.ecosolutionsworldwide.com/REALISATION.html">
+    <link rel="alternate" hreflang="en" href="https://www.ecosolutionsworldwide.com/en/REALISATION.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.ecosolutionsworldwide.com/REALISATION.html">
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/fphigrgy7/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ECOSOLUTIONS WORLDWIDE">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Our Achievements &amp; Field Evidence - Ecosolutions Worldwide">
+    <meta property="og:description" content="Documented portfolio of Ecosolutions Worldwide achievements: agroforestry diagnostics, citizen reforestation, position papers, forest governance and partnerships.">
+    <meta property="og:url" content="https://www.ecosolutionsworldwide.com/en/REALISATION.html">
+    <meta property="og:image" content="https://ik.imagekit.io/fphigrgy7/image1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="Documented portfolio of Ecosolutions Worldwide achievements: agroforestry diagnostics, citizen reforestation, position papers, forest governance and partnerships.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    
+    <style>
+        /* Section principale de la galerie */
+        .gallery-section {
+            padding: 60px 0;
+            background-color: #fcfcfc;
+        }
+
+        /* Barre de filtres par nature d'intervention */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 35px;
+        }
+        .filter-btn {
+            background: #ffffff;
+            border: 1px solid #d5e5dc;
+            color: #1b4332;
+            padding: 9px 18px;
+            border-radius: 30px;
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .filter-btn:hover, .filter-btn.active {
+            background: #1b4332;
+            color: #ffffff;
+            border-color: #1b4332;
+        }
+
+        /* Grille de 3 colonnes */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+            gap: 30px;
+            margin-top: 25px;
+        }
+
+        /* Style individuel des cartes */
+        .gallery-card {
+            background: #ffffff;
+            border: 1px solid #eaeaea;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            position: relative;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+        }
+
+        .gallery-card:hover {
+            box-shadow: 0 12px 26px rgba(0,0,0,0.09);
+            transform: translateY(-5px);
+        }
+
+        /* Zone de l'image en mode album */
+        .card-image-container {
+            position: relative;
+            width: 100%;
+            height: 230px;
+            overflow: hidden;
+        }
+
+        .card-image-container img:not(:first-of-type) {
+            display: none;
+        }
+
+        .card-image-container img:first-of-type {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-card:hover .card-image-container img:first-of-type {
+            transform: scale(1.05);
+        }
+
+        /* Badge catégorie sur l'image */
+        .card-badge {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            background-color: #27ae60;
+            color: #ffffff;
+            padding: 7px 14px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            z-index: 2;
+        }
+        .card-badge.badge-event { background-color: #2c5282; }
+        .card-badge.badge-advocacy { background-color: #b7791f; }
+        .card-badge.badge-study { background-color: #1b4332; }
+
+        /* Badge compteur de photos */
+        .album-count-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.75);
+            color: #fff;
+            padding: 5px 11px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            z-index: 2;
+        }
+
+        /* Badge PDF */
+        .pdf-count-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: #c53030;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            z-index: 2;
+        }
+
+        /* Contenu textuel de la carte */
+        .card-content {
+            padding: 22px 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-category {
+            font-size: 0.76rem;
+            color: #27ae60;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .card-title {
+            font-size: 1.18rem;
+            color: #1b4332;
+            margin-bottom: 12px;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+
+        /* Fiche synthèse sur la carte (Rôle & Livrable) */
+        .card-proof-meta {
+            background: #f6faf7;
+            border-left: 3px solid #27ae60;
+            padding: 9px 12px;
+            border-radius: 4px;
+            margin-bottom: 14px;
+            font-size: 0.83rem;
+            color: #333;
+            line-height: 1.5;
+        }
+        .card-proof-meta div {
+            margin-bottom: 3px;
+        }
+        .card-proof-meta div:last-child {
+            margin-bottom: 0;
+        }
+        .card-proof-meta strong {
+            color: #1b4332;
+        }
+
+        .card-excerpt {
+            font-size: 0.92rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 18px;
+            flex-grow: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            white-space: pre-line;
+        }
+
+        .card-footer {
+            border-top: 1px solid #eee;
+            padding-top: 13px;
+            font-size: 0.83rem;
+            color: #2d6a4f;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card-footer i {
+            margin-right: 6px;
+            color: #27ae60;
+        }
+        .read-more-link {
+            color: #b7791f;
+            font-size: 0.82rem;
+            white-space: nowrap;
+        }
+
+        /* Pagination au bas de la galerie */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .page-num {
+            width: 38px;
+            height: 38px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            color: #1b4332;
+            border: 1px solid #d5e5dc;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+
+        .page-num:hover, .page-num.active {
+            background-color: #27ae60;
+            border-color: #27ae60;
+            color: white;
+        }
+
+        /* STYLE DE LA BOÎTE DE DIALOGUE (BULLE ALBUM + FICHE DOCUMENTÉE + PDF) */
+        .album-modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .album-modal-overlay.active {
+            display: flex;
+        }
+
+        .album-modal-box {
+            background: #fff;
+            max-width: 820px;
+            width: 100%;
+            max-height: 90vh;
+            border-radius: 12px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            animation: popIn 0.25s ease-out;
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0.95); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .album-modal-close {
+            position: sticky;
+            top: 12px;
+            align-self: flex-end;
+            margin-right: 12px;
+            margin-bottom: -46px;
+            background: rgba(0, 0, 0, 0.75);
+            color: #fff;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 1.375rem;
+            cursor: pointer;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .album-slider {
+            position: relative;
+            background: #111;
+            width: 100%;
+            height: 410px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .album-slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .album-nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.125rem;
+            font-weight: bold;
+            cursor: pointer;
+            color: #222;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .album-prev { left: 15px; }
+        .album-next { right: 15px; }
+
+        .album-counter {
+            position: absolute;
+            bottom: 12px;
+            background: rgba(0,0,0,0.7);
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        .album-details {
+            padding: 25px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .album-details .modal-badge {
+            align-self: flex-start;
+            background: #27ae60;
+            color: #fff;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .album-details .modal-category {
+            color: #2e7d32;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .album-details .modal-title {
+            margin: 0;
+            font-size: 1.45rem;
+            color: #1b4332;
+        }
+
+        .modal-proof-box {
+            background: #f4fbf7;
+            border: 1px solid #d1f2de;
+            border-radius: 8px;
+            padding: 14px 18px;
+            font-size: 0.92rem;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        .album-details .modal-description {
+            font-size: 0.98rem;
+            line-height: 1.75;
+            color: #333;
+            white-space: pre-line;
+        }
+
+        .modal-pdf-container {
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+            background: #f9f9f9;
+            display: none;
+        }
+
+        .modal-pdf-container iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+            display: block;
+        }
+
+        .album-details .modal-footer {
+            margin-top: 10px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            color: #1b4332;
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+
+        @media (max-width: 600px) {
+            .album-slider { height: 280px; }
+            .album-details { padding: 20px; }
+        }</style>
+	<style>
+    @media (max-width: 768px) { .eco-footer-globe { font-size: 13.75rem; right: -50px; } .eco-footer-top { margin-bottom: 35px; } }</style>
+</head>
+<body>
+
+    <!-- Barre de Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Écosolutions Worldwide logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Ecosolutions</span>
+                    <span class="brand-sub">Worldwide</span>
+                </div>
+            </a>
+            <!-- Navigation principale : structurée avec sous-menus -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="about.html">The Organization <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="equipe.html">Team</a></li>
+                        <li><a href="partenaires.html">Partners</a></li>
+                        <li><a href="nous-rejoindre.html">Join us</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="services.html">Expertise &amp; GIS <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html">Services &amp; GIS</a></li>
+                        <li><a href="recherche.html">Scientific research</a></li>
+                        <li><a href="referentiel-evaluation.html">Framework &amp; Evaluation</a></li>
+                        <li><a href="etudes-diagnostics.html">Studies and diagnostics</a></li>
+                        <li><a href="regeneration-naturelle-assistee.html">Assisted natural regeneration</a></li>
+                        <li><a href="formations-renforcement-capacites.html">Training and capacity building</a></li>
+                    </ul>
+                </li>
+                <li><a href="projets.html">Projects</a></li>
+                <li><a href="REALISATION.html" class="active" aria-current="page">Achievements</a></li>
+                <li class="has-dropdown">
+                    <a href="observatoire.html">Resources <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="observatoire.html">Observatory</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="don.html" class="nav-don" title="Donate"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> <span class="nav-don-label">Donate</span></a>
+                <a href="../REALISATION.html" class="lang-switch" hreflang="fr" lang="fr" title="Version française" aria-label="Passer en français"><span>FR</span><span class="is-current">EN</span></a>
+                <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open the menu" aria-controls="mobileMenu" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu Mobile compatible avec script.js -->
+    <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <div class="mobile-menu-header">
+            <span>Navigation</span>
+            <button class="close-btn" id="closeMenu" type="button" aria-label="Close the menu">&times;</button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="mobile-group-title">The Organization</li>
+            <li><a href="about.html" class="mobile-sublink">About us</a></li>
+            <li><a href="equipe.html" class="mobile-sublink">Team</a></li>
+            <li><a href="partenaires.html" class="mobile-sublink">Partners</a></li>
+            <li><a href="nous-rejoindre.html" class="mobile-sublink">Join us</a></li>
+            <li class="mobile-group-title">Expertise &amp; GIS</li>
+            <li><a href="services.html" class="mobile-sublink">Services &amp; GIS</a></li>
+            <li><a href="recherche.html" class="mobile-sublink">Scientific research</a></li>
+            <li><a href="referentiel-evaluation.html" class="mobile-sublink">Framework &amp; Evaluation</a></li>
+            <li><a href="etudes-diagnostics.html" class="mobile-sublink">Studies and diagnostics</a></li>
+            <li><a href="regeneration-naturelle-assistee.html" class="mobile-sublink">Assisted natural regeneration</a></li>
+            <li><a href="formations-renforcement-capacites.html" class="mobile-sublink">Training and capacity building</a></li>
+            <li><a href="projets.html">Projects</a></li>
+            <li><a href="REALISATION.html" aria-current="page">Achievements</a></li>
+            <li class="mobile-group-title">Resources</li>
+            <li><a href="observatoire.html" class="mobile-sublink">Observatory</a></li>
+            <li><a href="publications.html" class="mobile-sublink">Publications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        <li><a href="don.html" class="mobile-don"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Donate</a></li>
+            <li><a href="../REALISATION.html" hreflang="fr" lang="fr"><i class="fas fa-language" aria-hidden="true"></i> Version française</a></li>
+        </ul>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Bannière de la page -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="badge-gold">Documented Portfolio &amp; Field Evidence</span>
+            <h1>Our Achievements &amp; Interventions</h1>
+            <p>Each sheet presents the context, period, location, the role of Écosolutions Worldwide and the deliverables produced in the field.</p>
+        </div>
+    </section>
+
+    <!-- Section Galerie / Portfolio -->
+    <section class="gallery-section">
+        <div class="container">
+
+            <!-- Filtres par type d'intervention -->
+            <div class="filter-bar" role="group" aria-label="Filter achievements">
+                <button class="filter-btn active" data-filter="all">All achievements</button>
+                <button class="filter-btn" data-filter="etude">Studies &amp; Diagnostics</button>
+                <button class="filter-btn" data-filter="terrain">Field Actions</button>
+                <button class="filter-btn" data-filter="plaidoyer">Advocacy &amp; Governance</button>
+                <button class="filter-btn" data-filter="partenariat">Partnerships &amp; NGO Life</button>
+            </div>
+            
+            <div class="gallery-grid">
+
+                <!-- CARTE 1 : CONCERTATION NATIONALE COP17 -->
+                <article class="gallery-card" data-page="1" data-type="plaidoyer">
+                    <div class="card-image-container">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image21.jpg" alt="Workshop preparing Cameroon&#x27;s position for COP17">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image23.jpg" alt="Group work at the COP17 workshop in Mbankomo">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image22.jpg" alt="Participants at the national COP17 workshop">
+                        <div class="card-badge badge-event">NATIONAL CONSULTATION</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">12 – 13 October 2026 • CBD COP17</div>
+                        <h3 class="card-title">Contribution to developing Cameroon's national position for COP17</h3>
+                        <div class="card-proof-meta">
+                            <div><strong>Role:</strong> Organization contributing to the technical work</div>
+                            <div><strong>Deliverable:</strong> Contribution to the national position (NBSAP III &amp; Kunming-Montreal Framework)</div>
+                        </div>
+                        <p class="card-excerpt">On 12 and 13 October 2026 in Mbankomo, Écosolutions Worldwide took part in the national workshop preparing the Cameroonian delegation for the 17th Conference of the Parties to the Convention on Biological Diversity (COP17), under the theme "On the road to COP17". Alongside Cameroon's CBD National Focal Point and other organizations, we contributed to the work on the country's priority issues: - The review of the National Biodiversity Strategy and Action Plan (NBSAP III) - Resource mobilization and financing mechanisms - Implementation of Article 8(j) on Indigenous peoples and local communities - Digital sequence information on genetic resources (DSI) - Scientific and technical issues related to the Kunming-Montreal Global Biodiversity Framework This collaborative work led to the formulation and adoption of Cameroon's official position ahead of COP17.</p>
+                        <div class="card-footer">
+                            <span><i class="fas fa-map-marker-alt"></i> Yaoundé — Mbankomo</span>
+                            <span class="read-more-link">View the album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARTE 2 : PREMIER ANNIVERSAIRE -->
+                <article class="gallery-card" data-page="1" data-type="partenariat">
+                    <div class="card-image-container">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image24.jpg" alt="Ecosolutions Worldwide&#x27;s first anniversary" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/IMG-20260605-WA0019.jpg?updatedAt=1793829639692" alt="Ecosolutions Worldwide team in the field" loading="lazy" decoding="async">
+                        <div class="card-badge">INSTITUTIONAL MILESTONE</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">25 September 2026 • Annual Review</div>
+                        <h3 class="card-title">Ecosolutions Worldwide's first anniversary: 1 year of scientific and territorial commitment</h3>
+                        <div class="card-proof-meta">
+                            <div><strong>Role:</strong> Institutional structuring &amp; activity review</div>
+                            <div><strong>Deliverable:</strong> Consolidation of the technical team and launch of regional projects</div>
+                        </div>
+                        <p class="card-excerpt">365 days after laying the first foundations of Écosolutions Worldwide in Dschang, the organization takes stock of its first year with a focus on scientific rigour and local action. Our mission remains clear: to produce reliable ecological and geospatial diagnostics, promote the restoration and rehabilitation of degraded land, and supervise internships and applied research in support of sustainable development. Thank you to all the members, scientific partners, volunteers and communities who support this momentum in Western Cameroon and beyond.</p>
+                        <div class="card-footer">
+                            <span><i class="fas fa-map-marker-alt"></i> Dschang, Western Cameroon</span>
+                            <span class="read-more-link">Details &amp; photos <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARTE 3 : NOTE DE POSITION CACAO (Avec PDF Google Drive) -->
+                <article class="gallery-card" data-pdf="1tyr9MLkqLNxHVfBzFSNVECKcKHxXFRdG" data-page="1" data-type="plaidoyer">
+                    <div class="card-image-container">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image25.jpg" alt="Position paper on lab-grown chocolate and natural cocoa" loading="lazy" decoding="async">
+                        <div class="pdf-count-badge"><i class="fas fa-file-pdf"></i> PDF included</div>
+                        <div class="card-badge badge-advocacy">ADVOCACY &amp; POSITION PAPER</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">September 2026 • Sustainable Value Chains</div>
+                        <h3 class="card-title">Lab-grown "chocolate": standing with 21 organizations to defend natural cocoa</h3>
+                        <div class="card-proof-meta">
+                            <div><strong>Role:</strong> Co-signatory &amp; agroecological analysis (Coalition of 21 CSOs)</div>
+                            <div><strong>Deliverable:</strong> Official position paper available as a PDF</div>
+                        </div>
+                        <p class="card-excerpt">Faced with the development of lab-grown "chocolate" production technologies led by biotech start-ups and agri-food giants, Écosolutions Worldwide has joined a coalition of 21 Cameroonian civil society organizations and producer organizations. Our approach is not to reject innovation, but to remind that a technology presented as an ecological solution must be assessed in all its dimensions. In Cameroon, where cocoa supports nearly 70% of the rural population and more than 600,000 households, replacing natural beans with patented cell-based production risks causing a major social crisis and slowing the efforts under way towards sustainable, zero-deforestation agroforestry. Through this joint position paper, we call for independent scientific studies on the health, environmental and socio-economic impact of these substitutes, for transparency, strict labelling, and direct support for smallholder agroforestry, as well as the creation of an Interministerial Committee for monitoring and defending Cameroonian natural cocoa (CIV-DCNC).</p>
+                        <div class="card-footer">
+                            <span><i class="fas fa-map-marker-alt"></i> Cameroon (National coalition)</span>
+                            <span class="read-more-link">Read the PDF <i class="fas fa-file-pdf"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARTE 4 : GOUVERNANCE FORESTIÈRE CS-GF -->
+                <article class="gallery-card" data-page="1" data-type="plaidoyer">
+                    <div class="card-image-container">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image28.jpg" alt="Forest governance workshop CS-GF Soa" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image29.jpg" alt="CS-GF civil society participants" loading="lazy" decoding="async">
+                        <div class="card-badge badge-advocacy">FOREST GOVERNANCE</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">28 – 29 July 2026 • CSO Consultation</div>
+                        <h3 class="card-title">Participation in structuring civil society representation within the CS-GF</h3>
+                        <div class="card-proof-meta">
+                            <div><strong>Role:</strong> Participating organization in the national workshop (FLAG / FGMC)</div>
+                            <div><strong>Deliverable:</strong> Validation of the terms of reference and election of CSO representatives</div>
+                        </div>
+                        <p class="card-excerpt">Committed to transparent and sustainable forest governance, Écosolutions Worldwide took part in the national civil society consultation workshop held in hybrid format on 28 and 29 July 2026 in Soa. Organized by the Field Legality Advisory Group (FLAG) with financial support from FGMC/Palladium, this meeting aimed to structure the representation of civil society organizations (CSOs) within the Forest Governance Monitoring Committee (CS-GF). At the end of the proceedings, participants amended and validated the designation criteria and the terms of reference for the CSOs sitting on the CS-GF and on the consultation framework. A plenary vote elected the three organizations tasked with carrying the voice of civil society within the committee: AJESH, FLAG and PAPEL. Through this participation, Écosolutions Worldwide reaffirms its commitment to working closely with all stakeholders for the concerted and rigorous management of Cameroon's forests.</p>
+                        <div class="card-footer">
+                            <span><i class="fas fa-map-marker-alt"></i> Soa / Yaoundé</span>
+                            <span class="read-more-link">View the album <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARTE 5 : JOURNÉE MONDIALE DE L'ENVIRONNEMENT -->
+                <article class="gallery-card" data-page="1" data-type="terrain">
+                    <div class="card-image-container">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image31.jpg" alt="World Environment Day Dschang" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image35.jpg" alt="Environmental awareness-raising in Dschang" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image34.jpg" alt="Citizen tree planting" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image33.jpg" alt="Ecosolutions team in the field" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image36.jpg" alt="Community mobilization in Dschang" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image37.jpg" alt="Urban reforestation in Dschang" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image32.jpg" alt="Citizen action for the environment" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image38.jpg" alt="Closing of the &quot;One citizen, one tree&quot; campaign" loading="lazy" decoding="async">
+                        <div class="card-badge">CITIZEN ACTION &amp; REFORESTATION</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">5 June 2026 • World Environment Day</div>
+                        <h3 class="card-title">Field mobilization for the "One citizen, one tree" municipal initiative in Dschang</h3>
+                        <div class="card-proof-meta">
+                            <div><strong>Role:</strong> Field co-facilitation alongside the Municipality of Dschang</div>
+                            <div><strong>Deliverable:</strong> Local awareness-raising and planting of fruit and ornamental trees</div>
+                        </div>
+                        <p class="card-excerpt">On 5 June 2026, on the occasion of World Environment Day, the Écosolutions Worldwide team answered the official call of the Municipality of Dschang to take part in a large awareness-raising and citizen reforestation campaign. Alongside other civil society organizations, our team travelled across the municipal territory to raise awareness among residents about preserving their living environment. Held under the theme "One citizen, one tree", this field day was marked by a multi-sector effort dedicated to planting fruit and ornamental trees to durably strengthen urban vegetation cover.</p>
+                        <div class="card-footer">
+                            <span><i class="fas fa-map-marker-alt"></i> Municipality of Dschang</span>
+                            <span class="read-more-link">8 photos <i class="fas fa-images"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARTE 6 : ÉTUDE AGROFORESTERIE CAFÉIÈRE -->
+                <article class="gallery-card" data-page="1" data-type="etude">
+                    <div class="card-image-container">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image40.jpg" alt="Floristic inventory of coffee agroforestry" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image44.jpg" alt="Dendrometric measurements in the field" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image43.jpg" alt="Coffee agroforestry system" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image41.jpg" alt="Botanical observation in Moungo and Noun" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image42.jpg" alt="Ecological inventory team" loading="lazy" decoding="async">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image39.jpg" alt="Analysis of associated biodiversity" loading="lazy" decoding="async">
+                        <div class="card-badge badge-study">STUDY &amp; FLORISTIC INVENTORY</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Ecological Diagnosis • Agroforestry</div>
+                        <h3 class="card-title">Assessment of floristic biodiversity in coffee agroforestry systems (Moungo &amp; Noun)</h3>
+                        <div class="card-proof-meta">
+                            <div><strong>Role:</strong> Protocol design, botanical inventories and comparative analysis</div>
+                            <div><strong>Deliverable:</strong> Floristic database and diagnosis of the intensification gradient</div>
+                        </div>
+                        <p class="card-excerpt">Our team carried out a detailed floristic inventory of coffee-based agroforestry systems in two emblematic basins of Cameroon: the Moungo division (Robusta-growing area in the Littoral) and the Noun division (highland Arabica and Robusta area in the West). These field diagnostics revealed remarkable floristic richness as well as strong variability between the two areas studied. Our analyses highlight a clear continuum between diversified agroforestry plots — characterized by a high density of shade trees and associated forest and fruit species — and simpler systems that gradually impoverish the natural environment. These results confirm the key role of coffee agroforestry in biodiversity conservation and in the economic resilience of producers.</p>
+                        <div class="card-footer">
+                            <span><i class="fas fa-map-marker-alt"></i> Moungo &amp; Noun basins</span>
+                            <span class="read-more-link">6 photos <i class="fas fa-images"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARTE 7 : PARTENARIAT TRÈFLE GREEN INITIATIVE (Page 2) -->
+                <article class="gallery-card" data-page="2" data-type="partenariat">
+                    <div class="card-image-container">
+                        <img src="https://ik.imagekit.io/fphigrgy7/image45.jpg" alt="Signing of the partnership between Écosolutions Worldwide and Trèfle Green Initiative" loading="lazy" decoding="async">
+                        <div class="card-badge">STRATEGIC PARTNERSHIP</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Collaboration Agreement • 2025 – 2026</div>
+                        <h3 class="card-title">Signing of a strategic agreement between Écosolutions Worldwide and Trèfle Green Initiative</h3>
+                        <div class="card-proof-meta">
+                            <div><strong>Role:</strong> Joint technical and scientific leadership</div>
+                            <div><strong>Deliverable:</strong> Framework agreement on restoration, research and training</div>
+                        </div>
+                        <p class="card-excerpt">In a spirit of synergy of action for the environment, Écosolutions Worldwide and Trèfle Green Initiative have formalized the signing of a strategic partnership agreement aimed at pooling their technical skills and means of intervention. Through this agreement, the two organizations collaborate on four priority areas: restoration of degraded ecosystems, applied scientific research, capacity building through training, and the promotion of sustainable development in the West Region of Cameroon.</p>
+                        <div class="card-footer">
+                            <span><i class="fas fa-map-marker-alt"></i> Dschang, Cameroon</span>
+                            <span class="read-more-link">View the sheet <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" id="galleryPagination">
+                <a href="#" class="page-num active" data-target="1">1</a>
+                <a href="#" class="page-num" data-target="2">2</a>
+                <a href="#" class="page-num" id="nextPage" aria-label="Next page"><i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="eco-footer">
+    <i class="fas fa-globe-africa eco-footer-globe" aria-hidden="true"></i>
+
+    <div class="eco-footer-inner">
+        <div class="eco-footer-top">
+            <a href="index.html" class="eco-footer-brand">
+                <img src="https://ik.imagekit.io/fphigrgy7/logo.png" alt="Ecosolutions Worldwide logo" loading="lazy" decoding="async">
+                <span>Ecosolutions Worldwide</span>
+            </a>
+            <div class="eco-footer-buttons">
+                <a href="nous-rejoindre.html" class="eco-footer-btn">Join us</a>
+                <a href="don.html" class="eco-footer-btn">Donate</a>
+            </div>
+        </div>
+
+        <div class="eco-footer-cols">
+            <div class="eco-footer-col">
+                <h4>Who we are</h4>
+                <ul>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="equipe.html">Our team</a></li>
+                    <li><a href="partenaires.html">Our partners</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Our services</h4>
+                <ul>
+                    <li><a href="services.html">Services &amp; GIS</a></li>
+                    <li><a href="recherche.html">Scientific research</a></li>
+                    <li><a href="referentiel-evaluation.html">Framework &amp; Evaluation</a></li>
+                    <li><a href="etudes-diagnostics.html">Studies and diagnostics</a></li>
+                    <li><a href="regeneration-naturelle-assistee.html">Assisted natural regeneration</a></li>
+                    <li><a href="formations-renforcement-capacites.html">Training and capacity building</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="projets.html">Projects</a></li>
+                    <li><a href="REALISATION.html">Achievements</a></li>
+                    <li><a href="observatoire.html">Observatory</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                </ul>
+            </div>
+            <div class="eco-footer-col">
+                <h4>Contact us</h4>
+                <p>Dschang, West Region, Cameroon</p>
+                <p>Tel: <a href="tel:+237699346168">+237 699 346 168</a></p>
+                <p><a href="mailto:ecosolutionsworldwide1@gmail.com">ecosolutionsworldwide1@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="eco-footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61567503350663" target="_blank" rel="noopener noreferrer" aria-label="Ecosolutions Worldwide on Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/ecosolutions-worldwide/" target="_blank" rel="noopener noreferrer" aria-label="Ecosolutions Worldwide on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/237699346168" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <div class="eco-footer-legal">
+        <p>Registration receipt No. 000089/RDA/F.34/SAAJP — Dschang | NIU: M092518807713F</p>
+        <p>© 2026 Ecosolutions Worldwide — All rights reserved | <a href="mentions-legales.html">Legal notice</a></p>
+    </div>
+</footer>
+
+    <script src="../js/script.js" defer></script>
+
+    <!-- SCRIPTS DE L'ALBUM, DU PDF, DES FILTRES ET DE LA PAGINATION -->
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        /* --- 1. GESTION DE LA BULLE ALBUM + PDF --- */
+        const modalHTML = `
+            <div class="album-modal-overlay" id="albumModal">
+                <div class="album-modal-box">
+                    <button class="album-modal-close" id="closeAlbumModal" aria-label="Fermer">&times;</button>
+                    <div class="album-slider">
+                        <button class="album-nav-btn album-prev" id="prevAlbumImg" aria-label="Previous photo">&#10094;</button>
+                        <img id="modalCurrentImg" src="" alt="Photo de l'album" loading="lazy" decoding="async">
+                        <button class="album-nav-btn album-next" id="nextAlbumImg" aria-label="Photo suivante">&#10095;</button>
+                        <div class="album-counter" id="albumCounter">1 / 1</div>
+                    </div>
+                    <div class="album-details">
+                        <span class="modal-badge" id="modalBadge"></span>
+                        <div class="modal-category" id="modalCategory"></div>
+                        <h3 class="modal-title" id="modalTitle"></h3>
+                        <div class="modal-proof-box" id="modalProofBox"></div>
+                        <div class="modal-description" id="modalDescription"></div>
+                        
+                        <div class="modal-pdf-container" id="modalPdfContainer">
+                            <iframe id="modalPdfFrame" src="" title="Associated PDF document"></iframe>
+                        </div>
+
+                        <div class="modal-footer" id="modalFooter"></div>
+                    </div>
+                </div>
+            </div>
+        `;
+        document.body.insertAdjacentHTML("beforeend", modalHTML);
+
+        const modal = document.getElementById("albumModal");
+        const modalImg = document.getElementById("modalCurrentImg");
+        const counter = document.getElementById("albumCounter");
+        const prevBtn = document.getElementById("prevAlbumImg");
+        const nextBtn = document.getElementById("nextAlbumImg");
+        const pdfContainer = document.getElementById("modalPdfContainer");
+        const pdfFrame = document.getElementById("modalPdfFrame");
+
+        let currentImages = [];
+        let currentIndex = 0;
+
+        function updateSlider() {
+            modalImg.src = currentImages[currentIndex];
+            counter.textContent = `${currentIndex + 1} / ${currentImages.length}`;
+            const hasMultiple = currentImages.length > 1;
+            prevBtn.style.display = hasMultiple ? "block" : "none";
+            nextBtn.style.display = hasMultiple ? "block" : "none";
+        }
+
+        const cards = Array.from(document.querySelectorAll(".gallery-card"));
+
+        cards.forEach(card => {
+            const imgs = Array.from(card.querySelectorAll(".card-image-container img")).map(img => img.src);
+
+            if (imgs.length > 1) {
+                const badge = document.createElement("div");
+                badge.className = "album-count-badge";
+                badge.innerHTML = `<i class="fas fa-images"></i> ${imgs.length} photos`;
+                card.querySelector(".card-image-container").appendChild(badge);
+            }
+
+            card.addEventListener("click", () => {
+                currentImages = imgs;
+                currentIndex = 0;
+                updateSlider();
+
+                document.getElementById("modalBadge").textContent = card.querySelector(".card-badge")?.textContent || "";
+                document.getElementById("modalCategory").textContent = card.querySelector(".card-category")?.textContent || "";
+                document.getElementById("modalTitle").textContent = card.querySelector(".card-title")?.textContent || "";
+                document.getElementById("modalProofBox").innerHTML = card.querySelector(".card-proof-meta")?.innerHTML || "";
+                document.getElementById("modalDescription").textContent = card.querySelector(".card-excerpt")?.textContent || "";
+                document.getElementById("modalFooter").innerHTML = card.querySelector(".card-footer span:first-child")?.innerHTML || "";
+
+                const pdfId = card.getAttribute("data-pdf");
+                if (pdfId && pdfId.trim() !== "") {
+                    pdfFrame.src = `https://docs.google.com/gview?url=https://drive.google.com/uc?id=${pdfId.trim()}&embedded=true`;
+                    pdfContainer.style.display = "block";
+                } else {
+                    pdfFrame.src = "";
+                    pdfContainer.style.display = "none";
+                }
+
+                modal.classList.add("active");
+                document.body.style.overflow = "hidden";
+            });
+        });
+
+        prevBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+            updateSlider();
+        });
+
+        nextBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            currentIndex = (currentIndex + 1) % currentImages.length;
+            updateSlider();
+        });
+
+        const closeModal = () => {
+            modal.classList.remove("active");
+            document.body.style.overflow = "";
+            pdfFrame.src = "";
+        };
+
+        document.getElementById("closeAlbumModal").addEventListener("click", closeModal);
+        modal.addEventListener("click", (e) => {
+            if (e.target === modal) closeModal();
+        });
+        document.addEventListener("keydown", (e) => {
+            if (!modal.classList.contains("active")) return;
+            if (e.key === "Escape") closeModal();
+            if (e.key === "ArrowLeft") prevBtn.click();
+            if (e.key === "ArrowRight") nextBtn.click();
+        });
+
+        /* --- 2. FILTRES & PAGINATION --- */
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const pageButtons = document.querySelectorAll(".pagination .page-num[data-target]");
+        const nextPageBtn = document.getElementById("nextPage");
+        const paginationBar = document.getElementById("galleryPagination");
+        let currentPage = 1;
+        let currentFilter = "all";
+
+        function renderGallery() {
+            if (currentFilter === "all") {
+                paginationBar.style.display = "flex";
+                cards.forEach(card => {
+                    const cardPage = Number(card.getAttribute("data-page") || 1);
+                    card.style.display = (cardPage === currentPage) ? "" : "none";
+                });
+                pageButtons.forEach(btn => {
+                    btn.classList.toggle("active", Number(btn.getAttribute("data-target")) === currentPage);
+                });
+            } else {
+                paginationBar.style.display = "none";
+                cards.forEach(card => {
+                    const cardType = card.getAttribute("data-type");
+                    card.style.display = (cardType === currentFilter) ? "" : "none";
+                });
+            }
+        }
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                filterButtons.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                currentFilter = btn.getAttribute("data-filter");
+                renderGallery();
+            });
+        });
+
+        pageButtons.forEach(btn => {
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+                currentPage = Number(btn.getAttribute("data-target"));
+                renderGallery();
+                document.querySelector(".gallery-grid")?.scrollIntoView({ behavior: "smooth" });
+            });
+        });
+
+        if (nextPageBtn) {
+            nextPageBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+                if (currentPage < pageButtons.length) {
+                    currentPage++;
+                    renderGallery();
+                    document.querySelector(".gallery-grid")?.scrollIntoView({ behavior: "smooth" });
+                }
+            });
+        }
+
+        renderGallery();
+    });
+    </script>
+</body>
+</html>

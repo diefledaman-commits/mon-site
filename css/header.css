@@ -1,0 +1,148 @@
+/* ===== En-tête & navigation (commun à toutes les pages sauf RNA qui a son propre en-tête) ===== */
+/* Navigation principale ECOSOLUTIONS : barre compacte avec sous-menus */
+        .site-header .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: nowrap;
+            gap: 18px;
+            position: relative;
+            z-index: 1000;
+        }
+
+.site-header .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+            text-decoration: none;
+        }
+
+.site-header .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+@media (min-width: 961px) {
+            .site-header .nav-links {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-wrap: nowrap;
+                gap: 22px;
+                margin: 0;
+                padding: 0;
+                list-style: none;
+            }
+            .site-header .nav-links > li { position: relative; margin: 0; }
+            .site-header .nav-links > li > a {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                font-size: 0.875rem;
+                font-weight: 600;
+                white-space: nowrap;
+                padding: 10px 4px;
+                text-decoration: none;
+                transition: color 0.2s ease;
+            }
+            .site-header .nav-links .fa-chevron-down {
+                font-size: 0.7rem;
+                transition: transform 0.25s ease;
+            }
+            .site-header .has-dropdown:hover > a .fa-chevron-down,
+            .site-header .has-dropdown:focus-within > a .fa-chevron-down {
+                transform: rotate(180deg);
+            }
+            .site-header .dropdown-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                min-width: 240px;
+                background: #ffffff;
+                border: 1px solid #e3e8e3;
+                border-top: 3px solid #2e7d32;
+                border-radius: 0 0 10px 10px;
+                box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+                list-style: none;
+                padding: 8px 0;
+                margin: 0;
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(8px);
+                transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+                z-index: 1050;
+            }
+            .site-header .has-dropdown:hover > .dropdown-menu,
+            .site-header .has-dropdown:focus-within > .dropdown-menu {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+            }
+            .site-header .dropdown-menu li { margin: 0; }
+            .site-header .dropdown-menu li a {
+                display: block;
+                padding: 10px 18px;
+                font-size: 0.8438rem;
+                font-weight: 500;
+                color: #26352d;
+                white-space: nowrap;
+                text-decoration: none;
+                transition: background 0.18s ease, color 0.18s ease, padding-left 0.18s ease;
+            }
+            .site-header .dropdown-menu li a:hover,
+            .site-header .dropdown-menu li a.active {
+                background: #f2f9f4;
+                color: #1b5e20;
+                padding-left: 22px;
+            }
+            .site-header .nav-actions .menu-toggle { display: none; }
+        }
+
+@media (max-width: 960px) {
+            .site-header .nav-links {
+                display: none;
+            }
+            .nav-actions { margin-left: auto; }
+            .nav-actions .menu-toggle {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 42px;
+                height: 42px;
+                border: 1px solid #e3e8e3;
+                border-radius: 8px;
+                background: #fff;
+                color: #1b5e20;
+            }
+            .mobile-menu { overflow-y: auto; }
+            .mobile-links { padding: 0; margin: 0; list-style: none; }
+            .mobile-links li { margin-bottom: 0; border-bottom: 1px solid #edf0ed; }
+            .mobile-links a { display: block; padding: 12px 4px; font-size: 0.9375rem; }
+            .mobile-links li.mobile-group-title {
+                padding: 14px 4px 6px;
+                font-size: 0.75rem;
+                font-weight: 800;
+                text-transform: uppercase;
+                letter-spacing: 0.8px;
+                color: #2e7d32;
+                background: #f7faf7;
+            }
+            .mobile-links a.mobile-sublink {
+                padding-left: 18px;
+                font-size: 0.9062rem;
+            }
+        }
+
+/* ===== Bouton « Faire un don » et sélecteur de langue ===== */
+.nav-don { display: inline-flex; align-items: center; gap: 8px; background: #fbc02d; color: #1b1b1b; font-weight: 700; font-size: 0.875rem; padding: 9px 16px; border-radius: 8px; text-decoration: none; white-space: nowrap; box-shadow: 0 4px 10px rgba(251,192,45,0.3); transition: background 0.2s ease, transform 0.2s ease; }
+.nav-don:hover { background: #fdd835; transform: translateY(-2px); }
+.lang-switch { display: inline-flex; align-items: stretch; border: 1px solid #cfdccf; border-radius: 8px; overflow: hidden; font-size: 0.8125rem; font-weight: 700; text-decoration: none; flex-shrink: 0; }
+.lang-switch span { padding: 8px 10px; color: #1b5e20; background: #fff; line-height: 1.2; }
+.lang-switch .is-current { background: #1b5e20; color: #fff; }
+.lang-switch:hover span:not(.is-current) { background: #f2f9f4; }
+.mobile-links a.mobile-don { font-weight: 700; color: #8a6d00; }
+@media (max-width: 1360px) { .nav-don-label { display: none; } .nav-don { padding: 9px 12px; } }
+@media (max-width: 960px) { .nav-don { display: none; } .lang-switch { margin-right: 8px; } }
